@@ -1,4 +1,4 @@
-# Frequency–timing ambiguity in sequential EIT: code and locked results
+# Identifiability of aliased periodic components in sequential electrical impedance tomography measurements: code and locked results
 
 MATLAB code and locked result files for the article *Identifiability of aliased periodic components in sequential electrical impedance tomography measurements*.
 
