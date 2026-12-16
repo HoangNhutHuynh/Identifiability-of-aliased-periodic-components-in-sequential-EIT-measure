@@ -12,7 +12,7 @@ cfg.notes = '';             % hypothesis / reason for this run (goes to the logs
 cfg.seed  = 1;
 cfg.root  = fileparts(mfilename('fullpath'));
 cfg.out_root = fullfile(cfg.root, 'runs');
-cfg.eidors_startup = '';    % e.g. '<path to>/eidors-v3.12-ng/eidors/startup.m' (empty: EIDORS already on the path)
+cfg.eidors_startup = '';    % e.g. 'C:\Hoang\EIT\eidors-v3.12-ng\eidors\startup.m'
 cfg.keep_figs_open = false;
 cfg.save_figs = false;       % false while tuning: no figures (metrics.csv is the record); true for final runs
 cfg.save_mat  = false;       % results.mat (images, ~4 MB per run) only when needed
@@ -68,7 +68,7 @@ cfg.sim.components = struct( ...
     'analyze',   {true,      true,      true,      true,      false});
 
 % ---- real data (chb_hfov_porcine by default)
-cfg.real.files     = {fullfile(fileparts(mfilename('fullpath')), 'Data', 'chb_hfov_porcine', 'CHB_pig06-55.get')};  % see README, Data
+cfg.real.files     = {'D:\EIT_data\chb_hfov_porcine\CHB_pig06-55.get'};  % EDIT
 cfg.real.reader    = 'goe_raw';    % 'goe_raw' (own reader, device order, drops unstored columns) | 'eidors'
 cfg.real.formats   = {'GET-RAW', 'GET'};   % tried in this order by eidors_readdata
 cfg.real.fs        = 44;        % data page: 44 Hz (.prl header is wrong)
