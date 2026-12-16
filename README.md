@@ -1,6 +1,6 @@
 # Frequency–timing ambiguity in sequential EIT: code and locked results
 
-MATLAB code and locked result files for the article *Frequency–Timing Ambiguity and Conditional Reconstruction of Periodic Components in Sequential Electrical Impedance Tomography*.
+MATLAB code and locked result files for the article *Identifiability of aliased periodic components in sequential electrical impedance tomography measurements*.
 
 In sequential EIT, measurement `m` of frame `n` is acquired at `t = nT + tau_m`. A periodic component at signed frequency `s` enters the data as `D(s) J X`, with `D(s) = diag(exp(i 2 pi s tau))`. The scripts test when components above half the frame rate can be separated from such data, and when their frequencies and the acquisition schedule cannot be identified.
 
