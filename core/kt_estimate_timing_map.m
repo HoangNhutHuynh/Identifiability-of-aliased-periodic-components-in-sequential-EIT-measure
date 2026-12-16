@@ -4,8 +4,8 @@ function [P, info] = kt_estimate_timing_map(Y, nus, stim_idx, k_idx, fs, P0, dut
 %   Y   : M x K data at the bins of K components (kt_spectrum)
 %   nus : 1 x K signed physical frequencies of those components (kt_alias_map .signed)
 %   For one frequency the normal matrix J'WJ + lam2*RtR does not depend on the
-%   schedule (D is unitary and diagonal), so the minimum objective Phi(tau) is
-%   -2 log evidence up to a constant: comparable across schedules. The images
+%   schedule (D is unitary and diagonal, W diagonal), so the minimum objective Phi(tau)
+%   is the negative log evidence up to a constant: comparable across schedules. The images
 %   are complex, so spatially varying phase (e.g. pendelluft) is allowed.
 %   Score = sum_k Phi_k; grid over dir (+1,-1), shift (0..S-1), duty_grid.
 %   info.phi(dir, shift+1, duty), info.phi_best, info.phi_no_timing (D = I).

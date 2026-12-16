@@ -109,6 +109,7 @@ for c = 1:numel(nu)
 end
 
 out.rows = rows;
+out.dv = dv_seq;          % G1-A: the same record for STR, STR-H, HR and KT-WA
 out.A = A;
 out.methods = methods;
 out.names = names;

@@ -27,6 +27,29 @@ function out = kt_exp_decim(cfg)
 %                                   line at its folded bin is chosen by the smaller negative
 %                                   log evidence (kt_log_evidence), i.e. without knowing
 %                                   which bins collide; logs 'sel_pair' and 'dnle'
+%   Options added for the G0 audit (Reviewer 2, 2026-12-08; defaults = legacy behaviour):
+%     cfg.decim.freq_source = 'low'  component frequencies, noise weights and alias orders
+%                                   from each reduced-rate offset alone (kt_lowrate_freq,
+%                                   bands in cfg.decim.low); default 'full' = from the
+%                                   full-rate record (oracle frequency, legacy)
+%     cfg.decim.ftc = 'stored'|'truetime'  adapted FTC on the stored rows (kt_ftc_rows);
+%                                   default 'native' (EIDORS, reciprocity-completed rows)
+%     cfg.decim.duty_max (above) is applied inside the schedule fit; the unconstrained fit
+%                                   is also logged ('duty_unconstrained_x_factor')
+%   Evaluation rows per component and offset: nu_hat, nu_ref, freq_err_rel, within_quarter_fs (|nu_hat - nu_ref| < fs'/4;
+%   named alias_ok in the G0/C5 files), alias_order_ref, alias_order_hat, signed_alias_match.
+%   out.manifest: inference provenance per offset and component (no reference values).
+%   Options added for G0-Close C5 (Reviewer 2, 2026-12-09; defaults = G0 behaviour):
+%     cfg.decim.weights = 'full'|'low'   noise weights W of the reconstruction (all methods);
+%                                   default 'auto' = low-rate W iff freq_source = 'low' (G0).
+%                                   'low' with oracle frequencies: kt_noise_floor of the offset at
+%                                   the folded oracle bins, same rule as kt_lowrate_freq (L.rec)
+%     cfg.decim.timing_weights          W of the schedule fit; default = decim.weights
+%     cfg.decim.sweep = struct('target', name, 'k', bins)  diagnostic: the target frequency is
+%                                   moved to nu_ref + k*fs'/F' with schedule, W, prior and the other
+%                                   frequencies fixed; the run's own frequency is added; out.sweep
+%   Logged as well: lam2 and source of both W, duty bound hit and ties of the schedule grid,
+%   SHA-256 of every reference image and of J, element areas, full-rate W and tau (out.refhash).
 %
 % Author: Hoang Nhut Huynh
 
@@ -84,6 +107,11 @@ try
     Aref = kt_analyze(dv, fs, nu, tau_f, rec, {'kt'}, opt);
     Xref = Aref.X.kt;
     fprintf('full-rate schedule: duty %.2f shift %d dir %+d\n', Pf.duty, Pf.shift, Pf.dir);
+    % C5: identity of the reference (complex images) and of the inputs that define it
+    refhash = cell(numel(nu) + 4, 4);
+    for c = 1:numel(nu), refhash(c, :) = {names{c}, nu(c), kt_hash(Xref(:, c)), norm(Xref(:, c))}; end
+    refhash(end-3:end, :) = {'_J', NaN, kt_hash(I.J), norm(I.J, 'fro'); '_area', NaN, kt_hash(I.area), sum(I.area); ...
+                             '_w_full', NaN, kt_hash(rec.w), sum(rec.w); '_tau_full', NaN, kt_hash(tau_f), sum(tau_f)};
 
     % --- alternative full-rate references (R2 review): every baseline also at the full
     %     rate, so each method can be scored against its own full-rate image ('rho_self')
@@ -113,6 +141,15 @@ try
     if nud(1) ~= nu(1), fprintf('reduced-rate reconstruction with f0 error %+.2f %%\n', 100*kt_get(cfg, 'decim.f0_err', 0)); end
     rows = {'', NaN, 'timing', 'full_rate', 'duty', Pf.duty; '', NaN, 'signal', 'global', 'f0', f0};
     methods = cfg.rec.methods;
+    fsrc = kt_get(cfg, 'decim.freq_source', 'full');
+    ftcm = kt_get(cfg, 'decim.ftc', 'native');
+    gridd = cfg.rec.duty_grid(cfg.rec.duty_grid <= kt_get(cfg, 'decim.duty_max', inf)/D + 1e-9);   % physical bound inside the fit
+    cfg.rtr_laplace = Mdl.RtR_laplace;
+    wsrc = kt_get(cfg, 'decim.weights', 'auto');          % C5: W of the reconstruction
+    twsrc = kt_get(cfg, 'decim.timing_weights', wsrc);    % C5: W of the schedule fit
+    sw = kt_get(cfg, 'decim.sweep', []);
+    sweep = zeros(0, 22);
+    manifest = cell(0, 19);
     Cd = kt_alias_map(nud, fsd, cfg.rec.tol_factor*fsd/floor(F/D));
     for c = 1:numel(C)
         fprintf('  %-8s %6.2f Hz -> bin %5.2f Hz at %g Hz (ell %d)%s\n', names{c}, nu(c), Cd(c).bin, fsd, Cd(c).ell, ...
@@ -123,7 +160,47 @@ try
         dvd = dv(:, 1+o:D:end);
         Fd = size(dvd, 2);
         optd = opt; optd.tol = cfg.rec.tol_factor*fsd/Fd;
-        Cdo = kt_alias_map(nud, fsd, optd.tol);
+        recd = rec; nudo = nud;
+        Lw = struct('status', {repmat({'full_rate_oracle'}, 1, numel(nud))}, ...
+                    'cands', {repmat({''}, 1, numel(nud))}, 'cand_phi', {repmat({''}, 1, numel(nud))}, ...
+                    'margin', nan(1, numel(nud)));
+        if strcmp(fsrc, 'low')           % G0: nothing from the full-rate record enters inference
+            Lw = kt_lowrate_freq(dvd, fsd, names, cfg, I, P0, gridd, optd);
+            nudo = Lw.nu; recd = Lw.rec;
+        elseif ~strcmp(fsrc, 'full')
+            error('kt_exp_decim: unknown decim.freq_source "%s"', fsrc);
+        end
+        recL = [];                       % C5: low-rate noise weights
+        if any(strcmp({wsrc, twsrc}, 'low'))
+            if strcmp(fsrc, 'low')
+                recL = Lw.rec;
+            else                         % oracle frequencies: same rule as L.rec in kt_lowrate_freq
+                Lx = kt_lowrate_freq(dvd, fsd, names, cfg, I, P0, gridd, optd);   % only Lx.excl is used
+                recL = kt_recon_matrix(I.J, kt_noise_floor(dvd, fsd, [abs(mod(nudo + fsd/2, fsd) - fsd/2), Lx.excl], ...
+                                       cfg.rec.window, 4*fsd/Fd), prior, cfg.rec.alpha, Mdl.RtR_laplace);
+            end
+        end
+        rect = pickw(twsrc, recd, rec, recL);    % recd is the G0 ('auto') choice at this point
+        recd = pickw(wsrc, recd, rec, recL);
+        rows = [rows; {'offset', o, 'weights', 'recon', 'is_low_rate', double(~isequal(recd.w, rec.w)); ...
+                       'offset', o, 'weights', 'recon', 'lam2', recd.lam2; ...
+                       'offset', o, 'weights', 'timing', 'is_low_rate', double(~isequal(rect.w, rec.w)); ...
+                       'offset', o, 'weights', 'timing', 'lam2', rect.lam2}]; %#ok<AGROW>
+        % C5 addendum (R-C5-01): NOSER is rebuilt from the weighted Hessian, P(W) = diag(J'WJ),
+        % so P(cW) = cP(W); the aggregate ratio q_W = lam2 tr(P)/tr(H) is alpha by construction.
+        % Per-direction effect of W on the operator: change of R and of diag(P) against full-rate W.
+        for wr = {'recon', recd; 'timing', rect}'
+            rw = wr{2};
+            rows = [rows; {'offset', o, 'weights', wr{1}, 'tr_H', trace(rw.H); ...
+                           'offset', o, 'weights', wr{1}, 'tr_lam2P', rw.lam2*trace(rw.RtR); ...
+                           'offset', o, 'weights', wr{1}, 'q_W', rw.lam2*trace(rw.RtR)/trace(rw.H); ...
+                           'offset', o, 'weights', wr{1}, 'R_reldiff_vs_full', norm(rw.R - rec.R, 'fro')/norm(rec.R, 'fro'); ...
+                           'offset', o, 'weights', wr{1}, 'diagP_corr_vs_full', min(min(corrcoef(diag(rw.RtR), diag(rec.RtR))))}]; %#ok<AGROW>
+        end
+        refhash = [refhash; {sprintf('o%d_w_recon', o), NaN, kt_hash(recd.w), sum(recd.w); ...
+                             sprintf('o%d_w_timing', o), NaN, kt_hash(rect.w), sum(rect.w); ...
+                             sprintf('o%d_diagP_recon', o), NaN, kt_hash(diag(recd.RtR)), sum(diag(recd.RtR))}]; %#ok<AGROW>
+        Cdo = kt_alias_map(nudo, fsd, optd.tol);
         okd = [Cdo.valid] & arrayfun(@(c) sum([Cdo.group] == c.group) == 1, Cdo);
         switch cfg.decim.timing
             case 'full'
@@ -133,8 +210,17 @@ try
                 tau_d = kt_timing_model(I.stim_idx, I.k_idx, fsd, Pu);
             case 'decimated'
                 Yd = kt_spectrum(dvd, fsd, [Cdo(okd).bin], cfg.rec.window);
-                gridd = cfg.rec.duty_grid(cfg.rec.duty_grid <= kt_get(cfg, 'decim.duty_max', inf)/D + 1e-9);   % R2: optional physical bound
-                Pd = kt_estimate_timing_map(Yd, [Cdo(okd).signed], I.stim_idx, I.k_idx, fsd, P0, gridd, rec);
+                [Pd, ti] = kt_estimate_timing_map(Yd, [Cdo(okd).signed], I.stim_idx, I.k_idx, fsd, P0, gridd, rect);
+                Pu = Pd;
+                if numel(gridd) < numel(cfg.rec.duty_grid)   % log what the unconstrained fit would give
+                    Pu = kt_estimate_timing_map(Yd, [Cdo(okd).signed], I.stim_idx, I.k_idx, fsd, P0, cfg.rec.duty_grid, rect);
+                end
+                rows = [rows; {'offset', o, 'timing', 'decimated', 'duty_unconstrained_x_factor', Pu.duty*D}]; %#ok<AGROW>
+                % C5 (R-C4-03): grid diagnostics; ties are resolved by the first minimum (dir +1, low shift, low duty)
+                rows = [rows; {'offset', o, 'timing', 'decimated', 'grid_duty_max_x_factor', max(gridd)*D; ...
+                               'offset', o, 'timing', 'decimated', 'duty_at_bound', double(Pd.duty >= max(gridd) - 1e-12); ...
+                               'offset', o, 'timing', 'decimated', 'n_ties', ...
+                               nnz(abs(ti.phi(:) - ti.phi_best) <= 1e-9*max(1, abs(ti.phi_best)))}]; %#ok<AGROW>
                 tau_d = kt_timing_model(I.stim_idx, I.k_idx, fsd, Pd);
                 fprintf('offset %d: schedule at %g Hz: duty %.2f (expected %.2f) shift %d dir %+d\n', ...
                     o, fsd, Pd.duty, Pf.duty/D, Pd.shift, Pd.dir);
@@ -144,18 +230,22 @@ try
         end
         % R2: optional unaliased nuisance line (ell = 0) at the folded bin of every aliased
         % component, solved jointly by 'kt' (a real-data collision with a measured reference)
-        nud_an = nud;
+        nud_an = nudo;
         if kt_get(cfg, 'decim.nuisance_l0', false)
             ia = find([Cdo.valid] & [Cdo.ell] ~= 0);
-            nud_an = [nud, [Cdo(ia).bin]];
+            nud_an = [nudo, [Cdo(ia).bin]];
         end
-        Ad = kt_analyze(dvd, fsd, nud_an, tau_d, rec, methods, optd);
+        Ad = kt_analyze(dvd, fsd, nud_an, tau_d, recd, methods, optd);
         mlist = methods;
+        if ~isempty(sw)                  % C5 diagnostic sweep of one target frequency
+            ct = find(strcmp(names, sw.target));
+            sweep = [sweep; sweep_target(dvd, fsd, nudo, ct, nu(ct), tau_d, recd, optd, Xref, I.area, Fd, o, sw.k)]; %#ok<AGROW>
+        end
         if strcmp(kt_get(cfg, 'decim.nuisance_select', ''), 'evidence') && isfield(Ad.X, 'kt')
             % R3: blind choice between the k-t model and the k-t model with an unaliased line
             % at the folded bin, by the negative log evidence of each bin
             ia = find([Cdo.valid] & [Cdo.ell] ~= 0);
-            An = kt_analyze(dvd, fsd, [nud, [Cdo(ia).bin]], tau_d, rec, {'kt'}, optd);
+            An = kt_analyze(dvd, fsd, [nudo, [Cdo(ia).bin]], tau_d, recd, {'kt'}, optd);
             try                     % noise weights of the reduced record
                 wd = kt_noise_floor(dvd, fsd, [[Cdo([Cdo.valid]).bin], cfg.real.extra_excl], cfg.rec.window, 4*fsd/Fd);
             catch
@@ -165,8 +255,8 @@ try
             for c = ia
                 gA = find([Ad.C.group] == Ad.C(c).group & [Ad.C.valid]);
                 gN = find([An.C.group] == An.C(c).group & [An.C.valid]);
-                nleA = kt_log_evidence(rec, Ad.Y(:, c), tau_d, [Ad.C(gA).signed], wd);
-                nleN = kt_log_evidence(rec, An.Y(:, c), tau_d, [An.C(gN).signed], wd);
+                nleA = kt_log_evidence(recd, Ad.Y(:, c), tau_d, [Ad.C(gA).signed], wd);
+                nleN = kt_log_evidence(recd, An.Y(:, c), tau_d, [An.C(gN).signed], wd);
                 pick = nleN < nleA - kt_get(cfg, 'decim.select_margin', 0);
                 if pick, Xs(:, c) = An.X.kt(:, c); end
                 rows = [rows; {'offset', o, names{c}, 'kt_sel', 'sel_pair', double(pick); ...
@@ -176,20 +266,41 @@ try
             mlist = [mlist, {'kt_sel'}];
         end
         if cfg.rec.try_eidors_ftc
-            Xf = kt_try_ftc(dvd, fsd, nud, tau_d, rec, optd, kt_fill_reciprocal(dvd, pairs, Mdl.inv.fmdl), mrow, kt_get(cfg, 'rec.ftc_method', 'FFT'));
+            switch ftcm
+                case 'native'
+                    Xf = kt_try_ftc(dvd, fsd, nudo, tau_d, recd, optd, kt_fill_reciprocal(dvd, pairs, Mdl.inv.fmdl), mrow, kt_get(cfg, 'rec.ftc_method', 'FFT'));
+                case 'stored'
+                    Xf = kt_ftc_rows(dvd, fsd, nudo, recd, optd, pairs, I.n_stim, 1);
+                case 'truetime'
+                    Xf = kt_ftc_rows(dvd, fsd, nudo, recd, optd, pairs, I.n_stim, 1/D);
+                otherwise
+                    error('kt_exp_decim: unknown decim.ftc "%s"', ftcm);
+            end
             if ~isempty(Xf), Ad.X.ftc = Xf; mlist = [mlist, {'ftc'}]; end %#ok<AGROW>
         end
         for k = 1:numel(cfg.rec.eidors_temporal)
             mt = cfg.rec.eidors_temporal{k};
             if strcmp(mt, 'time_prior')
-                Xt = kt_time_prior(rec, dvd, fsd, [Cdo.bin], cfg.rec.window, 2, 0.8);
+                Xt = kt_time_prior(recd, dvd, fsd, [Cdo.bin], cfg.rec.window, 2, 0.8);
             else
                 Xt = kt_eidors_temporal(Mdl.imdl, Mdl.inv, mrow, dvd, fsd, [Cdo.bin], cfg.rec.window, mt, cfg.rec.alpha);
             end
             if ~isempty(Xt), Ad.X.(mt) = Xt; mlist = [mlist, {mt}]; end %#ok<AGROW>
         end
         if o == 0, A0 = Ad; m0 = mlist; end
+        Pm = struct('duty', NaN, 'shift', NaN, 'dir', NaN);
+        if exist('Pd', 'var') && strcmp(cfg.decim.timing, 'decimated'), Pm = Pd; end
         for c = 1:numel(C)
+            % G0 evaluation: frequency used against the full-rate value (evaluation side only)
+            rows = [rows; {'offset', o, names{c}, 'freq', 'nu_hat', nudo(c); 'offset', o, names{c}, 'freq', 'nu_ref', nu(c); ...
+                           'offset', o, names{c}, 'freq', 'freq_err_rel', (nudo(c) - nu(c))/nu(c); ...
+                           'offset', o, names{c}, 'freq', 'within_quarter_fs', double(abs(nudo(c) - nu(c)) < fsd/4); ...   % was 'alias_ok' in G0/C5: a distance check, not the signed alias order
+                           'offset', o, names{c}, 'freq', 'alias_order_ref', Cd(c).ell; 'offset', o, names{c}, 'freq', 'alias_order_hat', Cdo(c).ell; ...
+                           'offset', o, names{c}, 'freq', 'signed_alias_match', double(Cdo(c).ell == Cd(c).ell); ...
+                           'offset', o, names{c}, 'freq', 'abstain', double(strcmp(Lw.status{c}, 'abstain'))}]; %#ok<AGROW>
+            manifest = [manifest; {o, names{c}, fsrc, nudo(c), Cdo(c).bin, Cdo(c).signed, Cdo(c).ell, Lw.status{c}, ...
+                strtrim(Lw.cands{c}), Lw.margin(c), Pm.duty*D, cfg.decim.timing, Pm.shift, Pm.dir, ...
+                wlabel(recd, rect, rec), size(dvd, 1), ftcm, Fd, strtrim(Lw.cand_phi{c})}]; %#ok<AGROW>
             if ~Cdo(c).valid, continue; end
             for k = 1:numel(mlist)
                 m = mlist{k};
@@ -257,6 +368,15 @@ try
     end
     summary = sprintf('fs %g -> %g Hz, timing %s | rho_ref (aliased): %s', fs, fsd, cfg.decim.timing, strjoin(parts, '; '));
     out.rows = rows;
+    out.refhash = refhash;
+    out.sweep = sweep;
+    out.sweep_cols = {'offset', 'k_bin', 'nu', 'is_run_freq', 'method', 'rho', 'amp', 'relerr', 'relerr_noconj', ...
+        'rho_noconj', 'rho_conj', 'phase_rad', 'disc_complex', 'rho_vs_k0', 'amp_vs_k0', 'rss_data', 'rss_kt_fixed', ...
+        'rss_kt_scaled', 'rtd_target_fixed_w', 'rtd_target_scaled_w', 'rtd_target_fixed_u', 'rtd_target_scaled_u'};
+    out.manifest = manifest;
+    out.manifest_cols = {'offset', 'target', 'f_source', 'nu_hat', 'beta', 'signed', 'alias_order', 'status', ...
+        'candidates', 'margin', 'duty_x_D', 'schedule_source', 'shift', 'dir', 'weights_source', 'M_used', 'ftc_mode', 'Fd', ...
+        'candidate_objectives'};
     if cfg.save_mat, save(fullfile(run.dir, 'results.mat'), 'out', 'Xref', '-v7'); end
     kt_run_end(run, rows, summary);
 catch err
@@ -267,4 +387,74 @@ end
 
 function s = ifelse(c, a, b)
 if c, s = a; else, s = b; end
+end
+
+function r = pickw(s, rAuto, rFull, rLow)
+% C5: noise-weight source; 'auto' keeps the G0 choice
+switch s
+    case 'auto', r = rAuto;
+    case 'full', r = rFull;
+    case 'low',  r = rLow;
+    otherwise, error('kt_exp_decim: unknown weight source "%s"', s);
+end
+end
+
+function s = wlabel(rr, rt, rf)
+% weights_source column: G0 labels when reconstruction and schedule use the same W
+lab = @(r) ifelse(isequal(r.w, rf.w), 'full_rate', 'reduced_rate');
+s = lab(rr);
+if ~strcmp(lab(rr), lab(rt)), s = sprintf('recon_%s;timing_%s', lab(rr), lab(rt)); end
+end
+
+function T = sweep_target(dvd, fsd, nus0, ct, nuref, tau, rec, opt, Xref, area, Fd, o, ks)
+% C5 diagnostic: target moved to nuref + k*fsd/Fd; schedule, W, prior and the other frequencies fixed.
+% Rows per frequency: method 1 = naive, 2 = kt. Columns as out.sweep_cols:
+%   relerr      min over global phase and conjugation (kt_compare); relerr_noconj: phase only
+%   phase_rad   angle of the winning inner product; NaN when amp < 1e-6
+%   disc_complex ||xh - x|| / ||x||, no alignment
+%   rho/amp_vs_k0  against the same method's image at k = 0 (direction vs scalar change)
+%   rss_*       relative weighted RSS of all components (kt_td_residual, squared ratio)
+%   rtd_target_* target residual r_TD (norm ratio): nuisance = fixed kt prediction of the other
+%               components at the run's own frequencies, same samples and denominator at every k;
+%               _w with the panel's W, _u unweighted (comparable across panels)
+% The residual columns come from the kt model and are repeated on the naive row.
+df = fsd / Fd;
+kg = (nus0(ct) - nuref) / df;                 % frequency of this run (G0 estimate or oracle)
+kk = unique([ks(:); kg]);
+meth = {'naive', 'kt'};
+A0 = kt_analyze(dvd, fsd, nus0, tau, rec, {'kt'}, opt);   % nuisance images, fixed for the sweep
+ok = [A0.C.valid];
+assert(ok(ct), 'sweep_target: target not valid at the run frequency');
+it = nnz(ok(1:ct));                           % target position among the valid components
+T = nan(2*numel(kk), 22); Xs = cell(2*numel(kk), 1);
+a = area(:); x = Xref(:, ct); n2 = sqrt(sum(a .* abs(x).^2));
+r = 0;
+for i = 1:numel(kk)
+    nus = nus0; nus(ct) = nuref + kk(i)*df;
+    A = kt_analyze(dvd, fsd, nus, tau, rec, meth, opt);
+    assert(isequal([A.C.valid], ok), 'sweep_target: valid set changed along the sweep');
+    Xu = A0.X.kt(:, ok); Xu(:, it) = A.X.kt(:, ct);
+    q = kt_td_residual(dvd, fsd, [A.C(ok).signed], tau, rec.J, Xu, rec.w, it);
+    for j = 1:2
+        xh = A.X.(meth{j})(:, ct);
+        s = kt_compare(xh, x, area);
+        n1 = sqrt(sum(a .* abs(xh).^2));
+        ipn = sum(a .* conj(xh) .* x); ipc = sum(a .* xh .* x);
+        ph = angle(ipn); if abs(ipc) > abs(ipn), ph = angle(ipc); end
+        if s.amp < 1e-6, ph = NaN; end
+        r = r + 1;
+        T(r, :) = [o, kk(i), nus(ct), double(abs(kk(i) - kg) < 1e-9), j, s.rho, s.amp, s.relerr, ...
+                   sqrt(max(n1^2 + n2^2 - 2*abs(ipn), 0))/n2, abs(ipn)/(n1*n2), abs(ipc)/(n1*n2), ph, ...
+                   sqrt(sum(a .* abs(xh - x).^2))/n2, NaN, NaN, q.data, q.fixed, q.scaled, ...
+                   q.target_fixed_w, q.target_scaled_w, q.target_fixed_u, q.target_scaled_u];
+        Xs{r} = xh;
+    end
+end
+for j = 1:2                                   % direction vs scale: against the image at k = 0 (nu_ref)
+    i0 = find(T(:, 5) == j & abs(T(:, 2)) < 1e-12, 1);
+    for i = find(T(:, 5) == j)'
+        s = kt_compare(Xs{i}, Xs{i0}, area);
+        T(i, 14:15) = [s.rho, s.amp];
+    end
+end
 end

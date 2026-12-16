@@ -5,6 +5,11 @@ function Mdl = kt_build_models(cfg, need_fwd)
 %     fmdl, vh (homogeneous voltages), J (normalised Jacobian, d(v/vh)/d sigma),
 %     nodes, elems, cent, area, R (model radius), stim_idx, k_idx, n_stim
 %   Mdl.RtR_laplace when cfg.rec.prior = 'laplace'.
+%   G1-B (2026-12-10): cfg.model.fwd_shape ~= 'circle' warps the forward mesh (kt_warp_shape); the
+%   phantom then stays in normalised coordinates: Mdl.fwd.cent/R are those of the circular mesh
+%   before the warp (node (r, theta) -> r*rho(theta), so u = r/rho(theta)), Mdl.fwd.cent_warped the
+%   real centroids. cfg.model.inv_elec_rot_deg rotates the whole inverse mesh with its electrodes
+%   counter-clockwise (electrode misplacement; the truth is evaluated at the rotated centroids).
 %   cfg.model.shape ~= 'circle': inverse mesh warped to a shape_library outline
 %   (kt_warp_shape), Mdl.inv.lung = anatomical lung mask (real data only; the
 %   forward model used for simulation stays circular).
@@ -15,6 +20,11 @@ function Mdl = kt_build_models(cfg, need_fwd)
 
 n = cfg.acq.n_elec;
 imdl = mk_common_model(cfg.model.inv, n);
+rot = kt_get(cfg, 'model.inv_elec_rot_deg', 0);
+if rot ~= 0
+    a = rot*pi/180;
+    imdl.fwd_model.nodes(:, 1:2) = imdl.fwd_model.nodes(:, 1:2) * [cos(a) sin(a); -sin(a) cos(a)];
+end
 lungs = {};
 if ~strcmp(cfg.model.shape, 'circle') && ~need_fwd
     [imdl.fwd_model, lungs] = kt_warp_shape(imdl.fwd_model, cfg.model.shape, cfg.model.rotate_deg);
@@ -37,7 +47,16 @@ if strcmp(cfg.rec.prior, 'laplace')
 end
 if need_fwd
     fm = mk_common_model(cfg.model.fwd, n);
-    Mdl.fwd = model_info(fm.fwd_model, cfg.model.fwd);
+    fshape = kt_get(cfg, 'model.fwd_shape', 'circle');
+    if strcmp(fshape, 'circle')
+        Mdl.fwd = model_info(fm.fwd_model, cfg.model.fwd);
+    else
+        I0 = model_info(fm.fwd_model, cfg.model.fwd);
+        Mdl.fwd = model_info(kt_warp_shape(fm.fwd_model, fshape, 0), [cfg.model.fwd '_' fshape]);
+        Mdl.fwd.cent_warped = Mdl.fwd.cent;
+        Mdl.fwd.cent = I0.cent;
+        Mdl.fwd.R = I0.R;
+    end
     if ~isequal(Mdl.fwd.stim_idx, Mdl.inv.stim_idx) || ~isequal(Mdl.fwd.k_idx, Mdl.inv.k_idx)
         error('kt_build_models: forward and inverse models order the measurements differently');
     end
