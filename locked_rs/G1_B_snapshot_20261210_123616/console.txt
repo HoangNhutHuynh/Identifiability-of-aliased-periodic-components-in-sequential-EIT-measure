@@ -1,0 +1,1719 @@
+MATLAB 26.2.0.3386108 (R2026b)
+EIDORS 3.12
+threads 6, PCWIN64, RUN_B = Bm Bs Be, SMOKE_B = 0
+sha256 7c9298f9c8a2cd2bcbb9c1787af71b444613ababc8121e2e28ae3779aea58b32 kt_alias_map.m
+sha256 d34b7a23ad4d768d51dd95e4923fc55ad8ee5fc893189e3c942460fe93408c41 kt_analyze.m
+sha256 5796974a44eb04ffad642802861041442b042fa3a610b3fbb00b91cb20f493cb kt_boot_ci.m
+sha256 d767f12f17d544f3e7e63ebecc5266d3e737480a05fe5d777802aaf4fd86eb0d kt_compare.m
+sha256 2d5771236b5e70d42aa97e6eaedf67f214d45cc2017557861e0a316c51e6c3ee kt_estimate_timing.m
+sha256 91ebc061f8f390ef7cc93be197ad9fb9e343d099d89a9c22618df55db615da80 kt_estimate_timing_free.m
+sha256 7237a08376413f90f94317cb2297b93a65ef7f47284297317443883b166d5148 kt_estimate_timing_map.m
+sha256 6b6330e9e8b701008c4b37f7b54c78d499a2f8a03a6f618b95e9513f67f4a564 kt_log_evidence.m
+sha256 1e98ef9276f628c30de7f5684a03969e262416fa9ceb081aea2013ebd1cfd6ef kt_lowrate_freq.m
+sha256 619b07e8e2722d2f66b6f21660c4c946bbfa9dcb1a3f091028baadd613050f06 kt_noise_floor.m
+sha256 d1aac727fa22b3a4fa87d39507cc8b696efafc825d05b1c76acf66973e1235e3 kt_quadrants.m
+sha256 64f876255aa8c1d6ca6169e2b976efcf791c923c38f72fa219d3a288ddca9a5c kt_recon_matrix.m
+sha256 4a2bbe691efffbb195ddecb8646118813c8c53725b62ac3d4a831fb121f88496 kt_separability.m
+sha256 1d45d5d4a181931f158034dd875696682e57e63d22db92286f8fae7aa03f8e5b kt_solve.m
+sha256 e9d21afcb81531a0d3ba3002932e4946f72427e8add2d037cc3d82647e51f28a kt_spectrum.m
+sha256 bd95b5e3d7a607e27c50d307f1c73fa32b4c44b927a1ae2a26951e667b22c0f5 kt_time_prior.m
+sha256 ed99aaf05fbd5ac50d2401ca4ff20ff8dd0340ab2d56d9890350ae8435eac310 kt_timing_model.m
+sha256 d5354e37744e66608da2b6637ce925ef402964fea20423c9c3cd94b645a46e6b kt_exp_collision.m
+sha256 019b5b5f01ea7893569b14a161ec805ea748ee24fc7309b5086882a99d9ce9cf kt_exp_decim.m
+sha256 16adeeaebb5d94e5dec05eb805b06ac3db0fbb8451a45d3029da2775a3c92837 kt_exp_real.m
+sha256 5abeda1f9caa44ef57bb924c2d2624c1b116fb4f566108f2f32b9fdf5fb8db13 kt_exp_sim.m
+sha256 2b0bc825c46e85e27244a159f4b8641f787d6e5b150dddbe43367a080c21ce82 kt_exp_sweep.m
+sha256 c80121bc1f5a7429c47fdf214e595062c19cffaae0d9ca0f316252b41ec41f64 kt_ftc_fft.m
+sha256 649515e050448be5b84382d080f378562897b863089aef7d5bcce1d8e225132d kt_ftc_rows.m
+sha256 d20d3ce6df589758eef749feb4d17d55425ae3fe0198610bfa418431418c5d13 kt_hash.m
+sha256 7ff2bcad1388f99fb65bf78a1efe956935c5325e20c7bfe18b651dbf13794d0c kt_hr_solve.m
+sha256 27c5f8a09ba84b6071e595f9c3dbf1453014cffdeb742b2c33772dc1e2f328fc kt_nl_index.m
+sha256 9ee1c1cf57fe2e8d57a709a2cc0603faf1f7f435fcabd49477276e82ae8769e4 kt_order_design.m
+sha256 f16d821cc9876abbc8cdebc308f325fd7f1e3132b0ee97321112b618eb8a16f3 kt_plot_grid.m
+sha256 14e2843da255edfa32a7b72e3caafe435c859efc76bbeff0c1cdc67195de2611 kt_r2_records.m
+sha256 d49cc84f5efdd61e0b71694067b7b2e663b70a147550d32d10b79284df9ee876 kt_selftest.m
+sha256 aa6fc667c8ed675ebb2c5fa794b4f09b09eb6cf42f656a137fecf45974c01a03 kt_sim_core.m
+sha256 a6a10427039bbcd00074052d7b74deffe9410e2e7c78c5cdda71cc236e494b13 kt_stagger_test.m
+sha256 63a175283c8e5bb0d850439dcc5e398480fa40e2fc39411bf64d2ef0604e2c22 kt_str_solve.m
+sha256 894799b42c9517e68e497d14314cd5e58ab98523a62d7e88666e1637d13fbadd kt_td_residual.m
+sha256 ad033fc878f307c0374c7a9dad2298382f12bddba68fb7f864b06e6d866368aa kt_test_g0.m
+sha256 63d9b15430b5f3770a793292e8f86fbb8fc6eb43b6124f10005029b8cf9441e4 kt_test_g1A.m
+sha256 1b6f685f0fc4445057961f1f1d9fa4f04453dc0d13f1eeaa19c9c56fe2b3e1bb kt_test_g1A0.m
+sha256 f538944115ff08b5bdf5b616d548eeccba09e434ee2743b8d4697fd11b57be5e kt_test_g1T.m
+sha256 4fe7b77112da216c32ffd563a019ad586f1c733c4479be99c4ca1799117fcdd9 kt_timing_cv.m
+sha256 907717f3cc5501a237e0fb368ec6e68b72ed759c291d928e555ee073ac21e54e kt_try_ftc.m
+sha256 929828de8848fc74b83aa8132accebd9ad68e06b8d37104c6e0114bb98fbbff2 kt_wa_solve.m
+sha256 847d951df7c1ea077721ed1e27f7aedbc45b9058a4e18ad29b5a5f7b1c8e8f87 kt_write_rows.m
+sha256 8d5320ff5bd04a6dc15b359509a40f33c71a9264af45811a886a5b5baeb2ff00 kt_write_struct.m
+sha256 5fce32b2e97e458ecf4e24262b6cc1b985ecad9855c4125543ae50037e844f55 kt_build_models.m
+sha256 46e0ccc0ac543772fe4977e14271eb8ebf221fd542e514c49afc2cdc694cbfe7 kt_eidors_temporal.m
+sha256 52cf4ffae7d8055adaaf96bd023be75449d6440db7c70ce8d9c6ab87ef7ce097 kt_fill_reciprocal.m
+sha256 79f0642ad4fb57c9d151dd6b9b0786d46d381c31f4fa549eab20d7cbc1098d1d kt_init_eidors.m
+sha256 2562161ea7830d53973e316bdb4a71903d18aee5bf6de463703008ca979499d7 kt_load_real.m
+sha256 709dd1cdd5cdc1c5059dc196bb22e3209aa5084b88f008ec4d08527c29817307 kt_match_rows.m
+sha256 8c76f5f73500b110c3b22361f1bb2455a442181d39b16be09e0671bb4ebdddce kt_phantom.m
+sha256 4e4d165663384a8b763fb5fb6dfc428b5fc221a0b84d1df39f859f02c4fe3f5a kt_read_goe_raw.m
+sha256 8f382eb8a5c8577a24749fb595bd55bf70da5f8120e28d134b0cd9472cbe045e kt_simulate.m
+sha256 6ca936aa1775291859519042d6a2b626e0093c1591f7b08829e24fe8f1c6a4ec kt_warp_shape.m
+sha256 1f1d938422c873577ef53e321d75ab6ea829da6e9cde3c9605d5ab283e06bebc kt_addpaths.m
+sha256 c7ffe54478ca0785c3871c62b86fbe8687b096194a25ee70705fe7d332ead8be kt_config.m
+sha256 a5d1df3fe8db9f1e61c797af4c9c3abb7f3393e60fa40c3be1eaca9a2cb9b1e4 run_C5.m
+sha256 51000f0c6f619935709b26aec812e167900054af24077f3f8731ea90b36c9cf2 run_E0_selftest.m
+sha256 095cec82599cb9cd2e991ec66818ef5642af1a02753a1c5cf68d606ca0619ab7 run_E10_pig_torso.m
+sha256 a1bf9b3212f609ab7a73428734a3ce1b400d315d78aa176a04a966888fb0bdab run_E10b_pig_torso_timing.m
+sha256 43b030bf65d8759ab28d1cd02570ab5a391cd13824100fc39b50ad63432b3d82 run_E1_sim.m
+sha256 e153566108933c1a23fb673a4c78542b0bd19a4d2ec0126de1e905a532c0064b run_E1d_phase.m
+sha256 f0acc26b2d5bcf91a107a594888c9681645cfcc65d243fe4947e8bfa3eca15df run_E2_sweeps.m
+sha256 eb65feff30103e09bab784ef2fa0dbb9a5fd212ed108a01ee3e4bd7ce08aab31 run_E3_collision.m
+sha256 da7598c4a67c88f11c68a00089619190bc9e25b49385f5f15a172a1e7697ba5e run_E4_real.m
+sha256 06fe52091e4717d8478fc0b097ac92d0c725c214f75829c34a50d1cb83413555 run_E5_neonate.m
+sha256 e24502a7e8156d52bb10bcfa844e330ec6599a04878bb884c3c08fdf2da112af run_E6_pig2003.m
+sha256 cb7b29951cbfaa40c41aef24923b32d49aa92f6aaa342866a05de360033f3e62 run_E7_decimation.m
+sha256 6730041378462138b80ae030586c059614d3de3595aea38d48df977e0604369d run_E8_shape_baselines.m
+sha256 694be068330b76de12ebaa900af49386c75c3b1e0a6db22a8b1a4c4176efa4a8 run_E9_extras.m
+sha256 4f61144e18a431e14815d0dc4f45f18efe52989f2db13f10a2996a8e7a050221 run_FINAL.m
+sha256 f08d4988c484d07cc04ecad6bc5fbaf6b7c4954c793858cd247776cda87f9b4d run_FINAL_E7.m
+sha256 21ef5ffae89d24b9e655a0a2f9c45370f1093faf2a8cf9c9160ed9ba2d8e4685 run_G0.m
+sha256 bb5b58440e1bca41aa6db7a2da7ad23095a858146cf7b2924f21cadfeaa43e76 run_G1_A.m
+sha256 b50a99fee30ae25ae724b0cfd4df139c39751a6cea85f0c94650fdec2397b51b run_G1_B.m
+sha256 1fddb1e9d9821da653f331f3ac541c26c65027cf070e7a0897dd7cc1f0025304 run_G1_gate.m
+sha256 2b72f17ff30dc3a0d1edf6c5fa8500f4780088299e8131c26d301c19aca28746 run_R1_revision.m
+sha256 7e137b3ea7fb04e4728c89d81b11f926a02544678f37b90727f06122018fc304 run_R2_revision.m
+sha256 554554ffbfdff39f10c23abcc2b2d66e82355861f6bb50164dce5135edd5ee56 run_R3_revision.m
+sha256 c82a49d26f7c635f3f9ec7705c1717d3cc9a60448fbbbf3d7468a2205fb0c7ac run_export_fig_data.m
+PASS T1 alias map bins/signed/ell | observed 0, tolerance 0.5
+PASS T2 Y = D(signed) J X~  nu 10.0 D 1 duty 0.9 c 0 d +1 | observed 8.78e-15, tolerance 1e-10
+PASS T2 Y = D(signed) J X~  nu 10.0 D 2 duty 0.9 c 0 d +1 | observed 8.94e-15, tolerance 1e-10
+PASS T2 Y = D(signed) J X~  nu 30.0 D 1 duty 0.9 c 0 d +1 | observed 1.18e-13, tolerance 1e-10
+PASS T2 Y = D(signed) J X~  nu 30.0 D 2 duty 0.9 c 0 d +1 | observed 9.3e-14, tolerance 1e-10
+PASS T2 Y = D(signed) J X~  nu 40.0 D 1 duty 0.9 c 0 d +1 | observed 5.28e-14, tolerance 1e-10
+PASS T2 Y = D(signed) J X~  nu 40.0 D 2 duty 0.9 c 0 d +1 | observed 5.23e-14, tolerance 1e-10
+PASS T2 Y = D(signed) J X~  nu 22.5 D 1 duty 0.9 c 0 d +1 | observed 3.91e-14, tolerance 1e-10
+PASS T2 Y = D(signed) J X~  nu 22.5 D 2 duty 0.9 c 0 d +1 | observed 1.56e-14, tolerance 1e-10
+PASS T2 Y = D(signed) J X~  nu 43.9 D 1 duty 0.9 c 0 d +1 | observed 2.48e-13, tolerance 1e-10
+PASS T2 Y = D(signed) J X~  nu 43.9 D 2 duty 0.9 c 0 d +1 | observed 4.39e-14, tolerance 1e-10
+PASS T2 Y = D(signed) J X~  nu 10.0 D 1 duty 0.5 c 5 d -1 | observed 7.41e-15, tolerance 1e-10
+PASS T2 Y = D(signed) J X~  nu 10.0 D 2 duty 0.5 c 5 d -1 | observed 7.69e-15, tolerance 1e-10
+PASS T2 Y = D(signed) J X~  nu 30.0 D 1 duty 0.5 c 5 d -1 | observed 1.32e-13, tolerance 1e-10
+PASS T2 Y = D(signed) J X~  nu 30.0 D 2 duty 0.5 c 5 d -1 | observed 1.08e-13, tolerance 1e-10
+PASS T2 Y = D(signed) J X~  nu 40.0 D 1 duty 0.5 c 5 d -1 | observed 6.65e-14, tolerance 1e-10
+PASS T2 Y = D(signed) J X~  nu 40.0 D 2 duty 0.5 c 5 d -1 | observed 6.76e-14, tolerance 1e-10
+PASS T2 Y = D(signed) J X~  nu 22.5 D 1 duty 0.5 c 5 d -1 | observed 4.73e-14, tolerance 1e-10
+PASS T2 Y = D(signed) J X~  nu 22.5 D 2 duty 0.5 c 5 d -1 | observed 2.21e-14, tolerance 1e-10
+PASS T2 Y = D(signed) J X~  nu 43.9 D 1 duty 0.5 c 5 d -1 | observed 2.6e-13, tolerance 1e-10
+PASS T2 Y = D(signed) J X~  nu 43.9 D 2 duty 0.5 c 5 d -1 | observed 5.66e-14, tolerance 1e-10
+PASS T2 Y = D(signed) J X~  nu 10.0 D 1 duty 1.0 c 15 d +1 | observed 7.48e-15, tolerance 1e-10
+PASS T2 Y = D(signed) J X~  nu 10.0 D 2 duty 1.0 c 15 d +1 | observed 7.6e-15, tolerance 1e-10
+PASS T2 Y = D(signed) J X~  nu 30.0 D 1 duty 1.0 c 15 d +1 | observed 1.27e-13, tolerance 1e-10
+PASS T2 Y = D(signed) J X~  nu 30.0 D 2 duty 1.0 c 15 d +1 | observed 1.02e-13, tolerance 1e-10
+PASS T2 Y = D(signed) J X~  nu 40.0 D 1 duty 1.0 c 15 d +1 | observed 6.05e-14, tolerance 1e-10
+PASS T2 Y = D(signed) J X~  nu 40.0 D 2 duty 1.0 c 15 d +1 | observed 5.97e-14, tolerance 1e-10
+PASS T2 Y = D(signed) J X~  nu 22.5 D 1 duty 1.0 c 15 d +1 | observed 4.41e-14, tolerance 1e-10
+PASS T2 Y = D(signed) J X~  nu 22.5 D 2 duty 1.0 c 15 d +1 | observed 1.76e-14, tolerance 1e-10
+PASS T2 Y = D(signed) J X~  nu 43.9 D 1 duty 1.0 c 15 d +1 | observed 2.51e-13, tolerance 1e-10
+PASS T2 Y = D(signed) J X~  nu 43.9 D 2 duty 1.0 c 15 d +1 | observed 5.9e-14, tolerance 1e-10
+PASS T3 single recovery nu 10 (signed 10) | observed 1.06e-14, tolerance 1e-06
+PASS T3 single recovery nu 30 (signed -30) | observed 1.05e-14, tolerance 1e-06
+PASS T4 joint recovery of an exact collision (duty 0.9) | observed 1.62e-14, tolerance 1e-06
+PASS T4 duty 0: stacked operator rank deficient (rank deficit) | observed 0, tolerance 0.5
+PASS T5 tau = duty T/S mod(d(s-1)-c, S) | observed 3.58e-16, tolerance 1e-10
+PASS T6 constrained duty grid max - 1/D | observed 0, tolerance 1e-12
+EIDORS:[frame_timing_correct: ignoring fwd_model]
+PASS T7 kt_ftc_fft == frame_timing_correct FFT | observed 3.2e-16, tolerance 1e-10
+PASS T8a kt_ftc_rows delays, half-stored, scale 1/2 | observed 0, tolerance 1e-10
+PASS T8b kt_ftc_fft aligns half-stored rows (duty 0.5) | observed 2.76e-15, tolerance 1e-10
+PASS T9a residual of the true images (fixed / scaled / data-only) | observed 4.31e-27, tolerance 1e-10
+PASS T9b residual of the kt_solve images, signed -30 branch | observed 6.28e-27, tolerance 1e-08
+PASS T9c wrong conjugation is detected (fixed residual > 0.1) | observed 0, tolerance 0.5
+PASS T9d Hann, offset 1, signed -36.07: target r_TD (factor 2, coherent gain, origin) | observed 0.00581, tolerance 0.02
+PASS T9e time origin shifted by one original frame is detected (r_TD > 0.5) | observed 0, tolerance 0.5
+PASS T9f half amplitude: fixed r_TD = 0.5, scaled r_TD recovers it | observed 0.00583, tolerance 0.04
+PASS T10 kt_hash deterministic, 64 hex, changes with 1 ulp | observed 0, tolerance 0.5
+kt_test_g0: ALL PASS (0 failed)
+A0-1    rect 30           PASS               op 8.8e-15 rhs 1.2e-13 X 1.1e-13 pred 1.0e-13 obj 1.5e-14 loc 3.8e-16 cond 5.3e+00
+A0-2    rect 11 33        PASS               op 2.7e-14 rhs 2.9e-14 X 2.7e-14 pred 2.3e-14 obj 3.7e-16 loc 1.3e-15 cond 1.8e+01
+A0-3    rect 10 54        PASS               op 6.4e-14 rhs 8.2e-14 X 7.5e-14 pred 7.4e-14 obj 1.7e-14 loc 1.3e-15 cond 1.8e+01
+A0-4    rect 10 20 30     PASS               op 9.8e-15 rhs 8.9e-14 X 8.3e-14 pred 8.2e-14 obj 2.0e-14 loc 4.5e-16 cond 5.3e+00
+A0-5a   rect 30           PASS               op 9.9e-15 rhs 1.2e-13 X 1.2e-13 pred 1.0e-13 obj 2.8e-14 loc 2.9e-16 cond 5.3e+00
+A0-5b   rect 11 33        PASS               op 2.9e-14 rhs 2.9e-14 X 2.7e-14 pred 2.3e-14 obj 2.5e-14 loc 1.3e-15 cond 1.8e+01
+A0-5c   rect 10 54        PASS               op 6.4e-14 rhs 8.2e-14 X 7.5e-14 pred 7.4e-14 obj 1.6e-14 loc 1.2e-15 cond 1.8e+01
+A0-5d   rect 10 20 30     PASS               op 9.5e-15 rhs 8.9e-14 X 8.3e-14 pred 8.2e-14 obj 2.0e-14 loc 3.1e-16 cond 5.3e+00
+A0-H1a  hann 30           PASS               op 1.7e-15 rhs 1.2e-13 X 1.2e-13 pred 1.1e-13 obj 1.2e-14 loc 3.8e-16 cond 5.3e+00
+A0-H1b  hann 11 33        PASS               op 3.4e-14 rhs 3.0e-14 X 3.0e-14 pred 2.5e-14 obj 1.0e-14 loc 1.2e-15 cond 1.8e+01
+A0-H1c  hann 10 20 30     PASS               op 7.7e-15 rhs 8.8e-14 X 8.5e-14 pred 8.4e-14 obj 2.6e-14 loc 4.6e-16 cond 5.3e+00
+A0-H2   hann 11 33        FAIL_AS_EXPECTED   op 6.7e-03 rhs 3.0e-14 X 1.2e-02 pred 8.7e-03 obj 3.2e-01 loc 1.2e-15 cond 1.8e+01
+A0-H3a  hann 44.05        REPORT             op 7.3e-01 rhs 4.3e-01 X 9.6e-01 pred 3.2e-01 obj 1.3e+00 loc 4.1e-16 cond 7.9e+00
+A0-H3b  hann 44.1         REPORT             op 3.0e-01 rhs 2.7e-01 X 1.8e-02 pred 1.6e-02 obj 6.9e+00 loc 5.1e-16 cond 6.1e+00
+A0-H3c  hann 10 10.1      REPORT             op 4.9e-01 rhs 4.5e-14 X 4.2e-01 pred 4.5e-01 obj 6.7e+00 loc 4.5e-16 cond 1.5e+01
+A0-H3d  hann 10.03        REPORT             op 4.9e-08 rhs 7.9e-10 X 4.2e-08 pred 3.7e-08 obj 3.1e-07 loc 6.0e-16 cond 5.3e+00
+kt_test_g1A0 (random): GATE PASS
+PASS A-T1 KT-WA recovers a near collision (0.5 bin, off-grid, Hann, both branches, mean) | observed 1.37e-13, tolerance 1e-06
+PASS A-T2 STR recovers the same off-grid near collision (rect, true frequencies) | observed 1.48e-14, tolerance 1e-06
+PASS A-T3 HR recovers it (channel fit, 2 frequencies, distinct folded bins) | observed 1.31e-14, tolerance 1e-06
+PASS A-T4 HR finite at an exact collision (pseudo-inverse) | observed 0, tolerance 0.5
+PASS A-T5 r.fixed equals the independent formula at an exact collision | observed 0, tolerance 1e-12
+PASS A-T6a singular channel design: r.data NaN in every channel | observed 0, tolerance 0.5
+PASS A-T6b no warning from kt_td_residual | observed 0, tolerance 0.5
+kt_test_g1A: ALL PASS (0 failed)
+model c2c2: 576 elements, 208 measurements, 16 injections
+model f2c2: 2304 elements, 208 measurements, 16 injections
+  nonlinear forward: frame 310 / 440
+Bm S1: nonlinear forward 0.6 min (M 208, N 576, F 440, F_ref 1000)
+Bm S1 20 dB true: done, 1.0 min elapsed
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.7509)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 275276.6
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.7549)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 276382.8
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.7559)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 279246.9
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.7528)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 277092.2
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.7549)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 276023.9
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.7533)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 281474.0
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.7516)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 279022.6
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.7542)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 271795.5
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.7539)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 271554.5
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.7537)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 282154.7
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.7542)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 280572.6
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.7526)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 286631.9
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.7525)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 269946.4
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.7541)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 279670.5
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.7524)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 277091.0
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.7538)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 273231.9
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.7536)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 278374.9
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.7537)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 278457.7
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.7559)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 267636.8
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.7524)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 291174.0
+Bm S1 20 dB estimate: done, 8.2 min elapsed
+Bm S1 30 dB true: done, 8.6 min elapsed
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7521)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 2695777.3
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7549)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 2706905.0
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7551)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 2720012.9
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7530)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 2722840.6
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7550)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 2696074.4
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7537)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 2751803.1
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7527)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 2736535.9
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7534)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 2675443.8
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7542)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 2655755.3
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7545)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 2754447.1
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7537)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 2751943.5
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7521)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 2828587.5
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7532)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 2624148.8
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7543)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 2728263.5
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7524)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 2749436.0
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7546)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 2665801.9
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7544)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 2714697.2
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7532)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 2723564.9
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7555)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 2626529.9
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7537)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 2831866.3
+Bm S1 30 dB estimate: done, 15.7 min elapsed
+Bm S1 40 dB true: done, 16.1 min elapsed
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7533)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 25607732.1
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7550)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 25711365.9
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7557)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 25935035.5
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7525)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 26381538.9
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7538)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 25606370.3
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7534)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 26316531.9
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7538)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 25796785.2
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7532)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 25603554.1
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7549)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 25331415.5
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7545)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 26164197.1
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7535)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 26379925.7
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7518)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 26933521.2
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7523)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 24925803.1
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7545)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 26004174.1
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7526)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 26381801.6
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7547)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 25554748.5
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7543)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 26128425.8
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7525)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 26049505.7
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7549)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 25105006.2
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7546)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 26467779.2
+Bm S1 40 dB estimate: done, 23.1 min elapsed
+  nonlinear forward: frame 54 / 440
+  nonlinear forward: frame 111 / 440
+  nonlinear forward: frame 164 / 440
+  nonlinear forward: frame 219 / 440
+  nonlinear forward: frame 270 / 440
+  nonlinear forward: frame 321 / 440
+  nonlinear forward: frame 373 / 440
+  nonlinear forward: frame 423 / 440
+  nonlinear forward: frame 830 / 1000
+Bm S2: nonlinear forward 3.3 min (M 208, N 576, F 440, F_ref 1000)
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+Bm S2 20 dB true: done, 26.7 min elapsed
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9876 (ignored 0.6233)
+timing (MAP, 1 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 5.0
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9879 (ignored 0.6270)
+timing (MAP, 1 components): duty 1.00 shift 0 dir +1, dPhi vs no timing 9.2
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9877 (ignored 0.6282)
+timing (MAP, 1 components): duty 0.99 shift 0 dir +1, dPhi vs no timing 6.0
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9875 (ignored 0.6245)
+timing (MAP, 1 components): duty 0.61 shift 11 dir -1, dPhi vs no timing 2.6
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9875 (ignored 0.6254)
+timing (MAP, 1 components): duty 0.52 shift 1 dir +1, dPhi vs no timing 1.6
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9882 (ignored 0.6254)
+timing (MAP, 1 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 4.9
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9880 (ignored 0.6253)
+timing (MAP, 1 components): duty 1.00 shift 0 dir +1, dPhi vs no timing 8.4
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9881 (ignored 0.6298)
+timing (MAP, 1 components): duty 0.73 shift 11 dir -1, dPhi vs no timing 3.6
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9876 (ignored 0.6256)
+timing (MAP, 1 components): duty 0.70 shift 2 dir +1, dPhi vs no timing 2.9
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9880 (ignored 0.6310)
+timing (MAP, 1 components): duty 1.00 shift 9 dir -1, dPhi vs no timing 11.6
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9882 (ignored 0.6276)
+timing (MAP, 1 components): duty 0.84 shift 0 dir +1, dPhi vs no timing 4.3
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9881 (ignored 0.6294)
+timing (MAP, 1 components): duty 0.99 shift 0 dir +1, dPhi vs no timing 6.2
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9875 (ignored 0.6270)
+timing (MAP, 1 components): duty 0.76 shift 9 dir -1, dPhi vs no timing 3.9
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9877 (ignored 0.6251)
+timing (MAP, 1 components): duty 1.00 shift 0 dir +1, dPhi vs no timing 6.4
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9880 (ignored 0.6282)
+timing (MAP, 1 components): duty 0.97 shift 0 dir +1, dPhi vs no timing 6.2
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9882 (ignored 0.6261)
+timing (MAP, 1 components): duty 1.00 shift 0 dir +1, dPhi vs no timing 9.3
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9881 (ignored 0.6350)
+timing (MAP, 1 components): duty 1.00 shift 0 dir +1, dPhi vs no timing 7.4
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9879 (ignored 0.6305)
+timing (MAP, 1 components): duty 0.90 shift 1 dir +1, dPhi vs no timing 5.5
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9877 (ignored 0.6263)
+timing (MAP, 1 components): duty 0.73 shift 15 dir +1, dPhi vs no timing 3.3
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9876 (ignored 0.6234)
+timing (MAP, 1 components): duty 0.76 shift 15 dir +1, dPhi vs no timing 3.9
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+Bm S2 20 dB estimate: done, 28.6 min elapsed
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+Bm S2 30 dB true: done, 28.9 min elapsed
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9876 (ignored 0.6235)
+timing (MAP, 1 components): duty 0.89 shift 0 dir +1, dPhi vs no timing 48.2
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9879 (ignored 0.6272)
+timing (MAP, 1 components): duty 0.99 shift 0 dir +1, dPhi vs no timing 59.7
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9879 (ignored 0.6269)
+timing (MAP, 1 components): duty 0.92 shift 0 dir +1, dPhi vs no timing 52.8
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9877 (ignored 0.6240)
+timing (MAP, 1 components): duty 0.78 shift 0 dir +1, dPhi vs no timing 37.1
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9876 (ignored 0.6265)
+timing (MAP, 1 components): duty 0.75 shift 0 dir +1, dPhi vs no timing 34.1
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9881 (ignored 0.6264)
+timing (MAP, 1 components): duty 0.89 shift 0 dir +1, dPhi vs no timing 49.1
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9880 (ignored 0.6265)
+timing (MAP, 1 components): duty 0.99 shift 0 dir +1, dPhi vs no timing 60.7
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9880 (ignored 0.6300)
+timing (MAP, 1 components): duty 0.82 shift 0 dir +1, dPhi vs no timing 40.6
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9876 (ignored 0.6261)
+timing (MAP, 1 components): duty 0.81 shift 0 dir +1, dPhi vs no timing 39.0
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9880 (ignored 0.6317)
+timing (MAP, 1 components): duty 0.99 shift 0 dir +1, dPhi vs no timing 62.2
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9882 (ignored 0.6267)
+timing (MAP, 1 components): duty 0.87 shift 0 dir +1, dPhi vs no timing 46.9
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9881 (ignored 0.6284)
+timing (MAP, 1 components): duty 0.91 shift 0 dir +1, dPhi vs no timing 52.4
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9876 (ignored 0.6262)
+timing (MAP, 1 components): duty 0.84 shift 0 dir +1, dPhi vs no timing 43.4
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9878 (ignored 0.6259)
+timing (MAP, 1 components): duty 0.91 shift 0 dir +1, dPhi vs no timing 51.6
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9881 (ignored 0.6282)
+timing (MAP, 1 components): duty 0.94 shift 0 dir +1, dPhi vs no timing 55.0
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9881 (ignored 0.6267)
+timing (MAP, 1 components): duty 1.00 shift 0 dir +1, dPhi vs no timing 60.9
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9880 (ignored 0.6335)
+timing (MAP, 1 components): duty 0.97 shift 0 dir +1, dPhi vs no timing 58.7
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9882 (ignored 0.6299)
+timing (MAP, 1 components): duty 0.91 shift 0 dir +1, dPhi vs no timing 52.9
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9878 (ignored 0.6269)
+timing (MAP, 1 components): duty 0.73 shift 0 dir +1, dPhi vs no timing 32.0
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9876 (ignored 0.6230)
+timing (MAP, 1 components): duty 0.78 shift 0 dir +1, dPhi vs no timing 39.7
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+Bm S2 30 dB estimate: done, 30.8 min elapsed
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+Bm S2 40 dB true: done, 31.1 min elapsed
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9875 (ignored 0.6229)
+timing (MAP, 1 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 478.1
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9879 (ignored 0.6271)
+timing (MAP, 1 components): duty 0.93 shift 0 dir +1, dPhi vs no timing 513.3
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9878 (ignored 0.6266)
+timing (MAP, 1 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 508.2
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9877 (ignored 0.6241)
+timing (MAP, 1 components): duty 0.86 shift 0 dir +1, dPhi vs no timing 451.4
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9876 (ignored 0.6256)
+timing (MAP, 1 components): duty 0.85 shift 0 dir +1, dPhi vs no timing 438.6
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9880 (ignored 0.6268)
+timing (MAP, 1 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 496.0
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9879 (ignored 0.6270)
+timing (MAP, 1 components): duty 0.93 shift 0 dir +1, dPhi vs no timing 520.2
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9879 (ignored 0.6305)
+timing (MAP, 1 components): duty 0.87 shift 0 dir +1, dPhi vs no timing 460.9
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9875 (ignored 0.6249)
+timing (MAP, 1 components): duty 0.87 shift 0 dir +1, dPhi vs no timing 456.8
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9879 (ignored 0.6311)
+timing (MAP, 1 components): duty 0.93 shift 0 dir +1, dPhi vs no timing 539.7
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9882 (ignored 0.6275)
+timing (MAP, 1 components): duty 0.89 shift 0 dir +1, dPhi vs no timing 478.9
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9880 (ignored 0.6279)
+timing (MAP, 1 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 500.9
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9875 (ignored 0.6252)
+timing (MAP, 1 components): duty 0.88 shift 0 dir +1, dPhi vs no timing 464.7
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9877 (ignored 0.6252)
+timing (MAP, 1 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 495.6
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9880 (ignored 0.6273)
+timing (MAP, 1 components): duty 0.91 shift 0 dir +1, dPhi vs no timing 509.6
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9880 (ignored 0.6269)
+timing (MAP, 1 components): duty 0.93 shift 0 dir +1, dPhi vs no timing 521.3
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9880 (ignored 0.6333)
+timing (MAP, 1 components): duty 0.92 shift 0 dir +1, dPhi vs no timing 524.9
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9881 (ignored 0.6297)
+timing (MAP, 1 components): duty 0.91 shift 0 dir +1, dPhi vs no timing 504.3
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9878 (ignored 0.6285)
+timing (MAP, 1 components): duty 0.85 shift 0 dir +1, dPhi vs no timing 421.8
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9876 (ignored 0.6234)
+timing (MAP, 1 components): duty 0.86 shift 0 dir +1, dPhi vs no timing 469.0
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+Bm S2 40 dB estimate: done, 33.0 min elapsed
+  nonlinear forward: frame 52 / 440
+  nonlinear forward: frame 104 / 440
+  nonlinear forward: frame 154 / 440
+  nonlinear forward: frame 205 / 440
+  nonlinear forward: frame 253 / 440
+  nonlinear forward: frame 300 / 440
+  nonlinear forward: frame 349 / 440
+  nonlinear forward: frame 398 / 440
+  nonlinear forward: frame 771 / 1000
+Bm S3: nonlinear forward 3.5 min (M 208, N 576, F 440, F_ref 1000)
+Bm S3 20 dB true: done, 37.0 min elapsed
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.5432)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 463052.1
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.5492)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 463953.1
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.5481)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 473419.7
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.5450)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 475061.8
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.5489)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 468553.9
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.5473)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 475979.6
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.5471)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 469406.5
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.5462)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 461528.3
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.5478)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 457826.6
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.5487)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 474837.0
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.5472)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 469782.8
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.5469)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 480484.1
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.5454)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 453247.5
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.5485)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 470010.3
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.5441)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 467326.6
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.5485)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 461129.3
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.5504)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 472756.5
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.5460)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 472025.8
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.5502)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 451713.0
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.5469)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 490190.0
+Bm S3 20 dB estimate: done, 40.8 min elapsed
+Bm S3 30 dB true: done, 41.3 min elapsed
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5429)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 4536228.6
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5501)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 4533239.6
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5479)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 4642125.7
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5449)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 4646144.8
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5493)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 4597553.5
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5478)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 4672690.4
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5470)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 4618356.2
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5461)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 4541935.8
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5482)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 4529730.4
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5494)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 4670107.1
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5467)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 4617001.2
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5478)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 4749158.1
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5458)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 4444879.6
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5467)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 4629742.3
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5424)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 4629241.6
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5490)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 4518256.8
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5494)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 4625243.6
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5452)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 4632975.0
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5502)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 4456645.2
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5477)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 4798088.6
+Bm S3 30 dB estimate: done, 45.1 min elapsed
+Bm S3 40 dB true: done, 45.6 min elapsed
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5425)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 43904617.0
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5517)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 43779470.3
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5485)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 45015840.6
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5451)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 44759720.8
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5482)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 44422275.2
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5476)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 44964558.3
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5471)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 44526376.8
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5464)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 43648156.2
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5491)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 44251034.4
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5497)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 45255026.2
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5464)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 45116963.3
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5482)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 46003703.4
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5455)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 42910228.0
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5448)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 44817612.1
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5425)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 44739558.5
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5479)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 43935304.7
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5491)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 44855780.8
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5446)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 44673591.5
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5499)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 42961065.7
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5489)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 45660510.8
+Bm S3 40 dB estimate: done, 49.4 min elapsed
+model c2c2: 576 elements, 208 measurements, 16 injections
+model f2c2: 2304 elements, 208 measurements, 16 injections
+shape pig_23kg: rotated 3.2 deg, mirrored 0, 1 lung outline(s)
+model f2c2_pig_23kg: 2304 elements, 208 measurements, 16 injections
+  nonlinear forward: frame 269 / 440
+Bs S1: nonlinear forward 0.7 min (M 208, N 576, F 440, F_ref 1000)
+Bs S1 20 dB true: done, 50.6 min elapsed
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.7474)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 266331.5
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.7515)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 266997.3
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.7518)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 269454.0
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.7498)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 266644.4
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.7516)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 264858.5
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.7503)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 272838.0
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.7482)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 269188.2
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.7505)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 261949.9
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.7501)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 263130.0
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.7496)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 272889.6
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.7511)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 270815.9
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.7485)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 277055.6
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.7480)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 262056.8
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.7510)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 270540.6
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.7489)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 267846.4
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.7507)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 263755.6
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.7502)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 267747.9
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.7506)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 267808.7
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.7533)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 256762.2
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.7500)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 280045.0
+Bs S1 20 dB estimate: done, 57.5 min elapsed
+Bs S1 30 dB true: done, 57.9 min elapsed
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7485)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 2615335.4
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7515)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 2614688.7
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7512)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 2646248.3
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7503)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 2621366.7
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7517)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 2579536.4
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7506)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 2657357.1
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7490)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 2642818.4
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7495)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 2583979.8
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7502)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 2575185.2
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7503)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 2680638.6
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7506)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 2662413.0
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7481)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 2731094.2
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7486)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 2552426.1
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7509)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 2636563.7
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7489)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 2663825.6
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7512)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 2579485.2
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7514)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 2623556.2
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7502)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 2629098.9
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7529)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 2530167.1
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7511)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 2736367.2
+Bs S1 30 dB estimate: done, 64.8 min elapsed
+Bs S1 40 dB true: done, 65.2 min elapsed
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7493)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 24814206.4
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7515)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 24809080.6
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7518)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 25049580.5
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7504)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 25337760.1
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7506)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 24641732.7
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7504)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 25409274.4
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7501)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 24958887.3
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7495)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 24854441.9
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7506)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 24647272.9
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7506)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 25380555.3
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7507)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 25596310.9
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7483)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 26022425.1
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7479)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 24090045.4
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7513)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 25149702.3
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7491)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 25469533.3
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7515)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 24703122.2
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7516)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 25175500.3
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7494)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 25161022.6
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7521)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 24213872.6
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7514)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 25653023.0
+Bs S1 40 dB estimate: done, 72.0 min elapsed
+  nonlinear forward: frame 50 / 440
+  nonlinear forward: frame 98 / 440
+  nonlinear forward: frame 146 / 440
+  nonlinear forward: frame 194 / 440
+  nonlinear forward: frame 240 / 440
+  nonlinear forward: frame 288 / 440
+  nonlinear forward: frame 334 / 440
+  nonlinear forward: frame 381 / 440
+  nonlinear forward: frame 427 / 440
+  nonlinear forward: frame 735 / 1000
+Bs S2: nonlinear forward 3.7 min (M 208, N 576, F 440, F_ref 1000)
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+Bs S2 20 dB true: done, 76.0 min elapsed
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9880 (ignored 0.6178)
+timing (MAP, 1 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 6.1
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9883 (ignored 0.6219)
+timing (MAP, 1 components): duty 1.00 shift 0 dir +1, dPhi vs no timing 10.5
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 0.99 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9882 (ignored 0.6226)
+timing (MAP, 1 components): duty 0.97 shift 0 dir +1, dPhi vs no timing 7.3
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9879 (ignored 0.6199)
+timing (MAP, 1 components): duty 0.61 shift 14 dir +1, dPhi vs no timing 3.1
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9879 (ignored 0.6213)
+timing (MAP, 1 components): duty 0.52 shift 1 dir +1, dPhi vs no timing 2.0
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9886 (ignored 0.6209)
+timing (MAP, 1 components): duty 0.97 shift 0 dir +1, dPhi vs no timing 7.2
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9884 (ignored 0.6194)
+timing (MAP, 1 components): duty 1.00 shift 0 dir +1, dPhi vs no timing 9.8
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9885 (ignored 0.6232)
+timing (MAP, 1 components): duty 0.68 shift 11 dir -1, dPhi vs no timing 3.7
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 0.99 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9880 (ignored 0.6197)
+timing (MAP, 1 components): duty 0.66 shift 9 dir -1, dPhi vs no timing 3.4
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9884 (ignored 0.6248)
+timing (MAP, 1 components): duty 1.00 shift 9 dir -1, dPhi vs no timing 12.6
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9886 (ignored 0.6230)
+timing (MAP, 1 components): duty 0.78 shift 0 dir +1, dPhi vs no timing 4.6
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9884 (ignored 0.6228)
+timing (MAP, 1 components): duty 1.00 shift 0 dir +1, dPhi vs no timing 8.0
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 0.99 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9880 (ignored 0.6197)
+timing (MAP, 1 components): duty 0.79 shift 15 dir +1, dPhi vs no timing 4.7
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9881 (ignored 0.6205)
+timing (MAP, 1 components): duty 1.00 shift 0 dir +1, dPhi vs no timing 7.8
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 0.99 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9885 (ignored 0.6221)
+timing (MAP, 1 components): duty 0.95 shift 0 dir +1, dPhi vs no timing 7.2
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9886 (ignored 0.6212)
+timing (MAP, 1 components): duty 1.00 shift 0 dir +1, dPhi vs no timing 11.4
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 0.99 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9885 (ignored 0.6296)
+timing (MAP, 1 components): duty 1.00 shift 0 dir +1, dPhi vs no timing 8.9
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 0.99 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9884 (ignored 0.6255)
+timing (MAP, 1 components): duty 0.95 shift 0 dir +1, dPhi vs no timing 7.6
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9881 (ignored 0.6223)
+timing (MAP, 1 components): duty 0.70 shift 15 dir +1, dPhi vs no timing 3.9
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 0.99 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9880 (ignored 0.6193)
+timing (MAP, 1 components): duty 0.71 shift 15 dir +1, dPhi vs no timing 4.2
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+Bs S2 20 dB estimate: done, 77.9 min elapsed
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+Bs S2 30 dB true: done, 78.1 min elapsed
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9881 (ignored 0.6180)
+timing (MAP, 1 components): duty 0.89 shift 0 dir +1, dPhi vs no timing 59.8
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9883 (ignored 0.6224)
+timing (MAP, 1 components): duty 0.98 shift 0 dir +1, dPhi vs no timing 71.8
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9883 (ignored 0.6214)
+timing (MAP, 1 components): duty 0.91 shift 0 dir +1, dPhi vs no timing 65.4
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9881 (ignored 0.6198)
+timing (MAP, 1 components): duty 0.79 shift 0 dir +1, dPhi vs no timing 48.3
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9881 (ignored 0.6223)
+timing (MAP, 1 components): duty 0.76 shift 0 dir +1, dPhi vs no timing 43.8
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9885 (ignored 0.6222)
+timing (MAP, 1 components): duty 0.91 shift 0 dir +1, dPhi vs no timing 64.6
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9885 (ignored 0.6207)
+timing (MAP, 1 components): duty 0.98 shift 0 dir +1, dPhi vs no timing 73.5
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 0.99 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9884 (ignored 0.6234)
+timing (MAP, 1 components): duty 0.83 shift 0 dir +1, dPhi vs no timing 52.4
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 0.99 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9880 (ignored 0.6200)
+timing (MAP, 1 components): duty 0.81 shift 0 dir +1, dPhi vs no timing 48.5
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9884 (ignored 0.6257)
+timing (MAP, 1 components): duty 0.97 shift 0 dir +1, dPhi vs no timing 75.1
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9886 (ignored 0.6225)
+timing (MAP, 1 components): duty 0.86 shift 0 dir +1, dPhi vs no timing 56.0
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9885 (ignored 0.6218)
+timing (MAP, 1 components): duty 0.92 shift 0 dir +1, dPhi vs no timing 66.4
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 0.99 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9881 (ignored 0.6192)
+timing (MAP, 1 components): duty 0.85 shift 0 dir +1, dPhi vs no timing 54.5
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9882 (ignored 0.6213)
+timing (MAP, 1 components): duty 0.91 shift 0 dir +1, dPhi vs no timing 64.3
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 0.99 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9885 (ignored 0.6222)
+timing (MAP, 1 components): duty 0.93 shift 0 dir +1, dPhi vs no timing 66.7
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9885 (ignored 0.6218)
+timing (MAP, 1 components): duty 1.00 shift 0 dir +1, dPhi vs no timing 75.6
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 0.99 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9885 (ignored 0.6281)
+timing (MAP, 1 components): duty 0.97 shift 0 dir +1, dPhi vs no timing 71.5
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 0.99 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9886 (ignored 0.6248)
+timing (MAP, 1 components): duty 0.93 shift 0 dir +1, dPhi vs no timing 67.9
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9883 (ignored 0.6232)
+timing (MAP, 1 components): duty 0.75 shift 0 dir +1, dPhi vs no timing 42.1
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9881 (ignored 0.6191)
+timing (MAP, 1 components): duty 0.80 shift 0 dir +1, dPhi vs no timing 50.5
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+Bs S2 30 dB estimate: done, 80.1 min elapsed
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+Bs S2 40 dB true: done, 80.3 min elapsed
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9880 (ignored 0.6173)
+timing (MAP, 1 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 594.5
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9883 (ignored 0.6218)
+timing (MAP, 1 components): duty 0.92 shift 0 dir +1, dPhi vs no timing 630.0
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9883 (ignored 0.6208)
+timing (MAP, 1 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 631.1
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9882 (ignored 0.6196)
+timing (MAP, 1 components): duty 0.87 shift 0 dir +1, dPhi vs no timing 567.3
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9880 (ignored 0.6215)
+timing (MAP, 1 components): duty 0.86 shift 0 dir +1, dPhi vs no timing 546.8
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9884 (ignored 0.6227)
+timing (MAP, 1 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 627.3
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9884 (ignored 0.6203)
+timing (MAP, 1 components): duty 0.92 shift 0 dir +1, dPhi vs no timing 640.8
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 0.99 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9884 (ignored 0.6240)
+timing (MAP, 1 components): duty 0.88 shift 0 dir +1, dPhi vs no timing 577.3
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 0.99 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9879 (ignored 0.6191)
+timing (MAP, 1 components): duty 0.87 shift 0 dir +1, dPhi vs no timing 565.4
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 0.99 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9883 (ignored 0.6253)
+timing (MAP, 1 components): duty 0.92 shift 0 dir +1, dPhi vs no timing 662.1
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9886 (ignored 0.6226)
+timing (MAP, 1 components): duty 0.88 shift 0 dir +1, dPhi vs no timing 585.3
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9884 (ignored 0.6213)
+timing (MAP, 1 components): duty 0.91 shift 0 dir +1, dPhi vs no timing 628.4
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 0.99 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9880 (ignored 0.6178)
+timing (MAP, 1 components): duty 0.88 shift 0 dir +1, dPhi vs no timing 578.1
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9882 (ignored 0.6208)
+timing (MAP, 1 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 616.5
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 0.99 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9884 (ignored 0.6212)
+timing (MAP, 1 components): duty 0.91 shift 0 dir +1, dPhi vs no timing 626.5
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 0.99 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9884 (ignored 0.6218)
+timing (MAP, 1 components): duty 0.93 shift 0 dir +1, dPhi vs no timing 647.1
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9884 (ignored 0.6281)
+timing (MAP, 1 components): duty 0.92 shift 0 dir +1, dPhi vs no timing 646.7
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 0.99 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9886 (ignored 0.6248)
+timing (MAP, 1 components): duty 0.91 shift 0 dir +1, dPhi vs no timing 630.8
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9882 (ignored 0.6239)
+timing (MAP, 1 components): duty 0.85 shift 0 dir +1, dPhi vs no timing 531.1
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9880 (ignored 0.6190)
+timing (MAP, 1 components): duty 0.87 shift 0 dir +1, dPhi vs no timing 584.8
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+Bs S2 40 dB estimate: done, 82.3 min elapsed
+  nonlinear forward: frame 45 / 440
+  nonlinear forward: frame 89 / 440
+  nonlinear forward: frame 135 / 440
+  nonlinear forward: frame 179 / 440
+  nonlinear forward: frame 221 / 440
+  nonlinear forward: frame 264 / 440
+  nonlinear forward: frame 306 / 440
+  nonlinear forward: frame 350 / 440
+  nonlinear forward: frame 394 / 440
+  nonlinear forward: frame 435 / 440
+  nonlinear forward: frame 728 / 1000
+Bs S3: nonlinear forward 4.0 min (M 208, N 576, F 440, F_ref 1000)
+Bs S3 20 dB true: done, 86.7 min elapsed
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.5365)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 451518.8
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.5432)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 451784.8
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.5410)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 461539.7
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.5405)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 459728.2
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.5440)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 453707.5
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.5426)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 464883.4
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.5414)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 458152.5
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.5393)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 448050.5
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.5412)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 448042.5
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.5418)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 462347.8
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.5420)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 458236.0
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.5399)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 468590.8
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.5362)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 443759.9
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.5440)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 458260.4
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.5382)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 456763.3
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.5435)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 449145.1
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.5451)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 460830.6
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.5394)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 459931.5
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.5459)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 438480.6
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.5421)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 475720.6
+Bs S3 20 dB estimate: done, 90.5 min elapsed
+Bs S3 30 dB true: done, 91.0 min elapsed
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5371)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 4438056.2
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5437)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 4429260.2
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5411)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 4542530.9
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5405)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 4518627.3
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5447)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 4455965.7
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5437)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 4561637.1
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5412)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 4506606.9
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5393)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 4418926.4
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5415)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 4433509.9
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5430)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 4542289.2
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5413)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 4512940.9
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5413)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 4631989.4
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5375)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 4354240.1
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5422)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 4517168.5
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5375)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 4516851.6
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5443)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 4409589.3
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5440)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 4525510.2
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5394)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 4527921.5
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5458)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 4321131.7
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5435)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 4662986.4
+Bs S3 30 dB estimate: done, 94.7 min elapsed
+Bs S3 40 dB true: done, 95.2 min elapsed
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5374)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 42820602.0
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5456)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 42738182.8
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5414)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 43872493.4
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5404)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 43701496.4
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5438)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 43107237.7
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5430)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 44068913.0
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5411)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 43540327.6
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5396)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 42519151.0
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5425)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 43363466.6
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5430)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 44046492.8
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5418)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 44173065.2
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5418)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 44943621.0
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5378)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 42039476.6
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5404)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 43671433.3
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5377)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 43686414.9
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5430)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 42866359.9
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5441)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 43918919.9
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5392)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 43609242.7
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5453)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 41937161.1
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5437)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 44589459.6
+Bs S3 40 dB estimate: done, 99.0 min elapsed
+model c2c2: 576 elements, 208 measurements, 16 injections
+model f2c2: 2304 elements, 208 measurements, 16 injections
+  nonlinear forward: frame 232 / 440
+Be S1: nonlinear forward 0.8 min (M 208, N 576, F 440, F_ref 1000)
+Be S1 20 dB true: done, 100.3 min elapsed
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.7509)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 275276.6
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.7549)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 276382.8
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.7559)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 279246.9
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.7528)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 277092.2
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.7549)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 276023.9
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.7533)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 281474.0
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.7516)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 279022.6
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.7542)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 271795.5
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.7539)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 271554.5
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.7537)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 282154.7
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.7542)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 280572.6
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.7526)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 286631.9
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.7525)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 269946.4
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.7541)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 279670.5
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.7524)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 277091.0
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.7538)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 273231.9
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.7536)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 278374.9
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.7537)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 278457.7
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.7559)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 267636.8
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.7524)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 291174.0
+Be S1 20 dB estimate: done, 107.4 min elapsed
+Be S1 30 dB true: done, 107.8 min elapsed
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7521)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 2695777.3
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7549)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 2706905.0
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7551)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 2720012.9
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7530)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 2722840.6
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7550)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 2696074.4
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7537)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 2751803.1
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7527)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 2736535.9
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7534)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 2675443.8
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7542)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 2655755.3
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7545)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 2754447.1
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7537)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 2751943.5
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7521)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 2828587.5
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7532)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 2624148.8
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7543)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 2728263.5
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7524)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 2749436.0
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7546)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 2665801.9
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7544)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 2714697.2
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7532)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 2723564.9
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7555)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 2626529.9
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7537)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 2831866.3
+Be S1 30 dB estimate: done, 114.7 min elapsed
+Be S1 40 dB true: done, 115.1 min elapsed
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7533)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 25607732.1
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7550)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 25711365.9
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7557)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 25935035.5
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7525)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 26381538.9
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7538)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 25606370.3
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7534)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 26316531.9
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7538)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 25796785.2
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7532)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 25603554.1
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7549)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 25331415.5
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7545)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 26164197.1
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7535)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 26379925.7
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7518)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 26933521.2
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7523)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 24925803.1
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7545)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 26004174.1
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7526)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 26381801.6
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7547)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 25554748.5
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7543)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 26128425.8
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7525)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 26049505.7
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7549)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 25105006.2
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.7546)
+timing (MAP, 4 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 26467779.2
+Be S1 40 dB estimate: done, 122.1 min elapsed
+  nonlinear forward: frame 243 / 440
+Be S2: nonlinear forward 0.8 min (M 208, N 576, F 440, F_ref 1000)
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+Be S2 20 dB true: done, 123.2 min elapsed
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9876 (ignored 0.6233)
+timing (MAP, 1 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 5.0
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9879 (ignored 0.6270)
+timing (MAP, 1 components): duty 1.00 shift 0 dir +1, dPhi vs no timing 9.2
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9877 (ignored 0.6282)
+timing (MAP, 1 components): duty 0.99 shift 0 dir +1, dPhi vs no timing 6.0
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9875 (ignored 0.6245)
+timing (MAP, 1 components): duty 0.61 shift 11 dir -1, dPhi vs no timing 2.6
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9875 (ignored 0.6254)
+timing (MAP, 1 components): duty 0.52 shift 1 dir +1, dPhi vs no timing 1.6
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9882 (ignored 0.6254)
+timing (MAP, 1 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 4.9
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9880 (ignored 0.6253)
+timing (MAP, 1 components): duty 1.00 shift 0 dir +1, dPhi vs no timing 8.4
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9881 (ignored 0.6298)
+timing (MAP, 1 components): duty 0.73 shift 11 dir -1, dPhi vs no timing 3.6
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9876 (ignored 0.6256)
+timing (MAP, 1 components): duty 0.70 shift 2 dir +1, dPhi vs no timing 2.9
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9880 (ignored 0.6310)
+timing (MAP, 1 components): duty 1.00 shift 9 dir -1, dPhi vs no timing 11.6
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9882 (ignored 0.6276)
+timing (MAP, 1 components): duty 0.84 shift 0 dir +1, dPhi vs no timing 4.3
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9881 (ignored 0.6294)
+timing (MAP, 1 components): duty 0.99 shift 0 dir +1, dPhi vs no timing 6.2
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9875 (ignored 0.6270)
+timing (MAP, 1 components): duty 0.76 shift 9 dir -1, dPhi vs no timing 3.9
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9877 (ignored 0.6251)
+timing (MAP, 1 components): duty 1.00 shift 0 dir +1, dPhi vs no timing 6.4
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9880 (ignored 0.6282)
+timing (MAP, 1 components): duty 0.97 shift 0 dir +1, dPhi vs no timing 6.2
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9882 (ignored 0.6261)
+timing (MAP, 1 components): duty 1.00 shift 0 dir +1, dPhi vs no timing 9.3
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9881 (ignored 0.6350)
+timing (MAP, 1 components): duty 1.00 shift 0 dir +1, dPhi vs no timing 7.4
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9879 (ignored 0.6305)
+timing (MAP, 1 components): duty 0.90 shift 1 dir +1, dPhi vs no timing 5.5
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9877 (ignored 0.6263)
+timing (MAP, 1 components): duty 0.73 shift 15 dir +1, dPhi vs no timing 3.3
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9876 (ignored 0.6234)
+timing (MAP, 1 components): duty 0.76 shift 15 dir +1, dPhi vs no timing 3.9
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+Be S2 20 dB estimate: done, 125.2 min elapsed
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+Be S2 30 dB true: done, 125.4 min elapsed
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9876 (ignored 0.6235)
+timing (MAP, 1 components): duty 0.89 shift 0 dir +1, dPhi vs no timing 48.2
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9879 (ignored 0.6272)
+timing (MAP, 1 components): duty 0.99 shift 0 dir +1, dPhi vs no timing 59.7
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9879 (ignored 0.6269)
+timing (MAP, 1 components): duty 0.92 shift 0 dir +1, dPhi vs no timing 52.8
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9877 (ignored 0.6240)
+timing (MAP, 1 components): duty 0.78 shift 0 dir +1, dPhi vs no timing 37.1
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9876 (ignored 0.6265)
+timing (MAP, 1 components): duty 0.75 shift 0 dir +1, dPhi vs no timing 34.1
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9881 (ignored 0.6264)
+timing (MAP, 1 components): duty 0.89 shift 0 dir +1, dPhi vs no timing 49.1
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9880 (ignored 0.6265)
+timing (MAP, 1 components): duty 0.99 shift 0 dir +1, dPhi vs no timing 60.7
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9880 (ignored 0.6300)
+timing (MAP, 1 components): duty 0.82 shift 0 dir +1, dPhi vs no timing 40.6
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9876 (ignored 0.6261)
+timing (MAP, 1 components): duty 0.81 shift 0 dir +1, dPhi vs no timing 39.0
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9880 (ignored 0.6317)
+timing (MAP, 1 components): duty 0.99 shift 0 dir +1, dPhi vs no timing 62.2
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9882 (ignored 0.6267)
+timing (MAP, 1 components): duty 0.87 shift 0 dir +1, dPhi vs no timing 46.9
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9881 (ignored 0.6284)
+timing (MAP, 1 components): duty 0.91 shift 0 dir +1, dPhi vs no timing 52.4
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9876 (ignored 0.6262)
+timing (MAP, 1 components): duty 0.84 shift 0 dir +1, dPhi vs no timing 43.4
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9878 (ignored 0.6259)
+timing (MAP, 1 components): duty 0.91 shift 0 dir +1, dPhi vs no timing 51.6
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9881 (ignored 0.6282)
+timing (MAP, 1 components): duty 0.94 shift 0 dir +1, dPhi vs no timing 55.0
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9881 (ignored 0.6267)
+timing (MAP, 1 components): duty 1.00 shift 0 dir +1, dPhi vs no timing 60.9
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9880 (ignored 0.6335)
+timing (MAP, 1 components): duty 0.97 shift 0 dir +1, dPhi vs no timing 58.7
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9882 (ignored 0.6299)
+timing (MAP, 1 components): duty 0.91 shift 0 dir +1, dPhi vs no timing 52.9
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9878 (ignored 0.6269)
+timing (MAP, 1 components): duty 0.73 shift 0 dir +1, dPhi vs no timing 32.0
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9876 (ignored 0.6230)
+timing (MAP, 1 components): duty 0.78 shift 0 dir +1, dPhi vs no timing 39.7
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+Be S2 30 dB estimate: done, 127.4 min elapsed
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+Be S2 40 dB true: done, 127.6 min elapsed
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9875 (ignored 0.6229)
+timing (MAP, 1 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 478.1
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9879 (ignored 0.6271)
+timing (MAP, 1 components): duty 0.93 shift 0 dir +1, dPhi vs no timing 513.3
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9878 (ignored 0.6266)
+timing (MAP, 1 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 508.2
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9877 (ignored 0.6241)
+timing (MAP, 1 components): duty 0.86 shift 0 dir +1, dPhi vs no timing 451.4
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9876 (ignored 0.6256)
+timing (MAP, 1 components): duty 0.85 shift 0 dir +1, dPhi vs no timing 438.6
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9880 (ignored 0.6268)
+timing (MAP, 1 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 496.0
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9879 (ignored 0.6270)
+timing (MAP, 1 components): duty 0.93 shift 0 dir +1, dPhi vs no timing 520.2
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9879 (ignored 0.6305)
+timing (MAP, 1 components): duty 0.87 shift 0 dir +1, dPhi vs no timing 460.9
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9875 (ignored 0.6249)
+timing (MAP, 1 components): duty 0.87 shift 0 dir +1, dPhi vs no timing 456.8
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9879 (ignored 0.6311)
+timing (MAP, 1 components): duty 0.93 shift 0 dir +1, dPhi vs no timing 539.7
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9882 (ignored 0.6275)
+timing (MAP, 1 components): duty 0.89 shift 0 dir +1, dPhi vs no timing 478.9
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9880 (ignored 0.6279)
+timing (MAP, 1 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 500.9
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9875 (ignored 0.6252)
+timing (MAP, 1 components): duty 0.88 shift 0 dir +1, dPhi vs no timing 464.7
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9877 (ignored 0.6252)
+timing (MAP, 1 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 495.6
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9880 (ignored 0.6273)
+timing (MAP, 1 components): duty 0.91 shift 0 dir +1, dPhi vs no timing 509.6
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9880 (ignored 0.6269)
+timing (MAP, 1 components): duty 0.93 shift 0 dir +1, dPhi vs no timing 521.3
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9880 (ignored 0.6333)
+timing (MAP, 1 components): duty 0.92 shift 0 dir +1, dPhi vs no timing 524.9
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9881 (ignored 0.6297)
+timing (MAP, 1 components): duty 0.91 shift 0 dir +1, dPhi vs no timing 504.3
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9878 (ignored 0.6285)
+timing (MAP, 1 components): duty 0.85 shift 0 dir +1, dPhi vs no timing 421.8
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+timing (coherence): duty 1.00 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9876 (ignored 0.6234)
+timing (MAP, 1 components): duty 0.86 shift 0 dir +1, dPhi vs no timing 469.0
+component hfov_h2 (22.00 Hz) folds onto DC/Nyquist at fs = 44 Hz: skipped
+Be S2 40 dB estimate: done, 129.6 min elapsed
+  nonlinear forward: frame 237 / 440
+Be S3: nonlinear forward 0.8 min (M 208, N 576, F 440, F_ref 1000)
+Be S3 20 dB true: done, 130.8 min elapsed
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.5432)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 463052.1
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.5492)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 463953.1
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.5481)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 473419.7
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.5450)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 475061.8
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.5489)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 468553.9
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.5473)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 475979.6
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.5471)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 469406.5
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.5462)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 461528.3
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.5478)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 457826.6
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.5487)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 474837.0
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.5472)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 469782.8
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.5469)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 480484.1
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.5454)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 453247.5
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.5485)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 470010.3
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.5441)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 467326.6
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.5485)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 461129.3
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.5504)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 472756.5
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.5460)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 472025.8
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.5502)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 451713.0
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 0.9999 (ignored 0.5469)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 490190.0
+Be S3 20 dB estimate: done, 134.7 min elapsed
+Be S3 30 dB true: done, 135.2 min elapsed
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5429)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 4536228.6
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5501)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 4533239.6
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5479)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 4642125.7
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5449)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 4646144.8
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5493)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 4597553.5
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5478)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 4672690.4
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5470)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 4618356.2
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5461)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 4541935.8
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5482)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 4529730.4
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5494)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 4670107.1
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5467)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 4617001.2
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5478)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 4749158.1
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5458)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 4444879.6
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5467)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 4629742.3
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5424)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 4629241.6
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5490)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 4518256.8
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5494)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 4625243.6
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5452)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 4632975.0
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5502)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 4456645.2
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5477)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 4798088.6
+Be S3 30 dB estimate: done, 139.1 min elapsed
+Be S3 40 dB true: done, 139.6 min elapsed
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5425)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 43904617.0
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5517)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 43779470.3
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5485)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 45015840.6
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5451)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 44759720.8
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5482)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 44422275.2
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5476)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 44964558.3
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5471)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 44526376.8
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5464)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 43648156.2
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5491)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 44251034.4
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5497)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 45255026.2
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5464)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 45116963.3
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5482)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 46003703.4
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5455)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 42910228.0
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5448)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 44817612.1
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5425)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 44739558.5
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5479)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 43935304.7
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5491)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 44855780.8
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5446)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 44673591.5
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5499)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 42961065.7
+timing (coherence): duty 0.90 shift 0 dir +1 (true 0.90 0 +1), coherence 1.0000 (ignored 0.5489)
+timing (MAP, 2 components): duty 0.90 shift 0 dir +1, dPhi vs no timing 45660510.8
+Be S3 40 dB estimate: done, 143.4 min elapsed
+sha256 af0faa6e8fc44013c42d606a6380fe52b1c3fda9d761568b015a2a4d49cdf339 G1_B_rows.csv
+sha256 c9bf22e085d827654bacfe6a2afca7d24bed27069fbeb4e1257d77c5d2a62719 G1_B_cells.csv
+sha256 7ebdfa3563e002471b2fc8cd01e5507f4c103612760e9762133fe3f1343bd801 G1_B_support.csv
+sha256 fd9e5362a6f08c37e1c4a2e3059abe546ed00a7260972317ab2d849f53d95363 G1_B_truth.csv
+sha256 3e18b386af9d3ae30f95f8968ece33f01f66c11c0624075e7cc586cb0a956564 G1_B_lines.csv
+sha256 fa0be83b643f78a20e6077c8198d34ebffcec3f5f2bf42800dcbf195064dd4fa G1_B_ledger.csv
+run_G1_B: 143.5 min
