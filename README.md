@@ -1,128 +1,71 @@
-# k-t EIT: recovery of temporally aliased periodic components in serial-acquisition EIT
+# Frequency–timing ambiguity in sequential EIT: code and locked results
 
-MATLAB code (with EIDORS) for the manuscript
+MATLAB code and locked result files for the article *Frequency–Timing Ambiguity and Conditional Reconstruction of Periodic Components in Sequential Electrical Impedance Tomography*.
 
-> H. N. Huynh, "k-t EIT: Recovery of Temporally Aliased Periodic Components in Serial-Acquisition Electrical Impedance Tomography," submitted to *IEEE Transactions on Medical Imaging*.
-
-Author: Hoang Nhut Huynh, National Chung Hsing University. License: MIT (see `LICENSE`).
-
-## What the method does
-
-Most EIT systems acquire the measurements of a frame one after another, so measurement *m* of frame *f* is taken at `t = f/fs + tau_m`. A periodic component above half the frame rate folds onto a lower frequency `beta`, but each measurement still carries the phase `exp(i 2 pi nu tau_m)` of the **true** frequency `nu`. k-t EIT puts the acquisition time of every measurement into the forward model:
-
-```
-Y(beta) = sum_k D(nu_k) J X_k,      D(nu) = diag(exp(i 2 pi nu tau_m))
-```
-
-- one component per frequency bin: phase derotation with the true `nu`, then the usual one-step reconstruction (same cost);
-- components that fold onto the same bin: joint MAP solve, possible only because the acquisition is serial;
-- the acquisition schedule `(duty, shift, direction)` is estimated from the data by MAP fitting and checked by two-fold cross-validation.
-
-All methods (naive, phase correction, k-t, EIDORS `frame_timing_correct`, temporal prior) share the same Jacobian, prior and regularization, so differences come from the treatment of time only.
+In sequential EIT, measurement `m` of frame `n` is acquired at `t = nT + tau_m`. A periodic component at signed frequency `s` enters the data as `D(s) J X`, with `D(s) = diag(exp(i 2 pi s tau))`. The scripts test when components above half the frame rate can be separated from such data, and when their frequencies and the acquisition schedule cannot be identified.
 
 ## Requirements
 
-- MATLAB (Signal Processing Toolbox not required).
-- EIDORS 3.12 (https://eidors3d.sourceforge.net). EIDORS is distributed under its own license (GPL) and is **not** included here. Either run its `startup.m` before using this code or set `cfg.eidors_startup` in `kt_config.m`.
-- Python 3 with `numpy`, `scipy`, `matplotlib` (only for redrawing the manuscript figures, `figures/requirements.txt`).
+- MATLAB (results were produced with R2026b). No toolboxes, no `parfor`.
+- EIDORS v3.12-ng (https://eidors3d.sourceforge.net). Place it beside this folder as `../eidors-v3.12-ng/`, or set `cfg.eidors_startup` in `kt_config.m` to the path of its `startup.m`.
 
 ## Data (not included)
 
-The real records are public in the EIDORS contributed-data repository: https://eidors3d.sourceforge.net/data_contrib.shtml (sections *Animal Data* and *Human Data*). They are not redistributed here. Each contributor may set its own license; attribution is required, so cite the source publication of every record you use.
-
-Download the records and place them as follows (folder and file names are those used by the scripts):
+The records are public in the EIDORS contributed-data repository (https://eidors3d.sourceforge.net/data_contrib.shtml, sections *Animal Data* and *Human Data*) and are not redistributed here. Cite the source publication of every record you use. Place the files as follows:
 
 | Folder under `Data/` | Files | Record | Source publication |
 |---|---|---|---|
-| `chb_hfov_porcine/` | `CHB_pig06-55.get` | HFOV pig, 44 frames/s, 104 stored measurements | Wolf et al., *Pediatr. Crit. Care Med.* 11:610, 2010 |
-| `pig_2003/` | `p1130107.get`, `p1130122.get` | PEEP-trial pig after lavage and after surfactant, 13 frames/s | Frerichs et al., *Intensive Care Med.* 29:2312, 2003 |
-| `if-neonate-ventilated/` | `nm18.get` | ventilated infant, 13 frames/s | Heinrich et al., *Intensive Care Med.* 32:1392, 2006 |
-| `Pig_torso/` | `g08-c003.get` ... `g10-c029.get` | two piglets, stepwise vital-capacity manoeuvre, 13 frames/s | Dargaville et al., *Intensive Care Med.* 36:1953, 2010 |
+| `chb_hfov_porcine/` | `CHB_pig06-55.get` | HFOV pig, 44 frames/s, 104 of 208 measurements stored | Wolf et al., *Pediatr. Crit. Care Med.* 11:610, 2010 |
+| `pig_2003/` | `p1130107.get`, `p1130122.get` | newborn piglet after lavage and after surfactant | Frerichs et al., *Intensive Care Med.* 29:2312, 2003 |
+| `if-neonate-ventilated/` | `nm18.get` | ventilated infant | Heinrich et al., *Intensive Care Med.* 32:1392, 2006 |
+| `Pig_torso/` | `g08-c003.get` ... `g10-c029.get` | two newborn piglets, stepwise vital-capacity manoeuvre | Dargaville et al., *Intensive Care Med.* 36:1953, 2010 |
 
-All records are Goe-MF II raw files (`.get`, 256 float32 values per frame) and are read by `eidors/kt_read_goe_raw.m`. The thorax contours come from the EIDORS `shape_library` (`pig_23kg`, `neonate`).
+All records are Goe-MF II raw files (`.get`) read by `eidors/kt_read_goe_raw.m`. Thorax contours come from the EIDORS `shape_library`.
 
-## Quick start
+## Layout
 
-```matlab
-% from the repository root, with EIDORS on the path
-run_E0_selftest        % checks the k-t core on a synthetic problem (no EIDORS needed); all lines PASS
-run_E1_sim             % main simulation, a few seconds
-run_FINAL_E7           % frame-removal test on the real records (~10 min)
+```
+kt_config.m, kt_addpaths.m   configuration and paths
+run_*.m                      one script per analysis (table below)
+core/                        sequential measurement model and solvers (no EIDORS calls)
+eidors/                      forward models, phantoms, sequential simulation, record reader
+exp/                         experiment helpers, estimators (HR, STR, KT), unit tests used as gates
+log/                         run folders, console capture, hashing
+locked_results/              result files used in the article (see below)
+MANIFEST_sha256.csv          SHA-256 of every file in this repository
 ```
 
-Every run writes a folder `runs/<date>_<time>_<experiment>_<tag>/` with `config.txt`, `console.txt` and `metrics.csv` (long format: `run_id, experiment, tag, param, pvalue, component, method, metric, value`), and appends to `runs/all_metrics.csv`, `runs/run_log.csv` and `runs/RUN_LOG.md`. Figures are written only when `cfg.save_figs = true`.
+Scripts write to `runs/` (created on first use, ignored by git) and record the SHA-256 of their code dependencies, inputs and outputs in a `console.txt` beside the outputs.
 
-All settings are in `kt_config.m`; a script changes a copy of `cfg` and calls one experiment function, so a variant is a new block with a new `cfg.tag`.
+## Analyses
 
-## Reproducing the manuscript
+Run from this folder in the order below. Later scripts check the SHA-256 of their inputs in `runs/` and stop if an input differs.
 
-| Manuscript item | Script | Output used |
+| Script | Analysis | Locked outputs |
 |---|---|---|
-| Simulation, oracle and 90° phase-lag cases | `run_FINAL.m` | `*_E1sim_FINAL_E1a_oracle`, `*_FINAL_E1d_lag90` |
-| Fig. 2(a), principal angles | `run_FINAL.m` | `*_E3collision_FINAL_E3` |
-| Fig. 2(b, c), nonlinear forward model, 20 noise seeds × 3 SNR | `run_R1_revision.m` (section X2, ~45 min) | `runs/R1_X2_nonlinear_sim.csv` |
-| Section V-A, model misspecification (stagger, jitter, f0 drift) | `run_R2_revision.m` (Y8) | `runs/R2_Y8_misspec.csv` |
-| Table I, schedule estimation with cross-validation | `run_FINAL.m` (E4 to E6), `run_E10b_pig_torso_timing.m` | `*_E4real_FINAL_*`, `*_E4real_E10b_*` |
-| Section V-B, stagger inside an injection | `run_R2_revision.m` (Y7) | `runs/R2_Y7_stagger.csv` |
-| Table II, HFOV regional measures (5-s blocks) | `run_FINAL.m` | `*_E4real_FINAL_E4_hfov` |
-| Table III, frame-removal results | `run_FINAL_E7.m`, `run_E10_pig_torso.m` | `*_E7decim_FINAL_E7_*`, `*_E7decim_E10_*` |
-| Table IV, variants: other references (Y1), schedules (Y2), unaliased line at the folded bin (Y3), alpha (Y4), priors (Y5), line chosen by evidence (Z1) | `run_R2_revision.m` (Y1 to Y5), `run_R3_revision.m` (Z1) | `runs/R2_Y*.csv`, `runs/R3_Z1_evidence.csv` |
-| Section V-D, HFOV duty bounded by 1/D | `run_R2_revision.m` (Y6) | `runs/R2_Y6_*.csv` |
-| Section V-E, FTC linear mode, f0 error, alias-order bound | `run_R1_revision.m` (X4 to X7) | `*_R1_X*` |
-| Section V-E, factor-3 removal; slow line | `run_E9_extras.m` | `*_E7decim_E9b_*`, `*_E9c_*` |
-| Discussion, injection order permuted in every frame (simulation) | `run_R3_revision.m` (Z2) | `runs/R3_Z2_order.csv` |
-| Figs. 3 to 5, images and error maps | `run_FINAL_E7.m`, `run_E10b_pig_torso_timing.m` (figure section), then `run_export_fig_data.m` | `*_data.mat` next to the `.fig` files |
+| `run_G0.m` | Retrospective records: frequency provenance, physical duty bound, frame-timing correction with nominal timing | `G0_V0.csv` ... `G0_V5.csv`, `G0_manifest.csv`; slot- and component-level summaries of these in `G0_postrun/G0_slots.csv`, `G0_postrun/G0_components.csv` |
+| `run_C5.m` | Retrospective frequency × noise-weight factorial: F0 oracle, F1 full-rate frequencies with reduced-rate weights (primary), F3 proposed frequencies | `C5_F0.csv`, `C5_F1.csv`, `C5_F3.csv`, `C5_refhash.csv`, `C5_manifest.csv`; component-level summary in `G0_postrun/C5/C5_components_17x6.csv` |
+| `run_G1_gate.m` | Gates: STR and STR-H against the frequency-domain estimator; mirror and same-sign families | `G1_gate_A0.csv`, `G1_gate_T.csv` |
+| `run_G1_A.m` | Linear simulations on the 16-electrode Jacobian: isolated aliased harmonic, exact collision, cardiac-line collision, collision detuning | `G1_A_rows.csv`, `G1_A_cells.csv` |
+| `run_G1_B.m` | Nonlinear simulations with analytical truth: mesh, shape and electrode-position mismatch | `G1_B_lines.csv`, `G1_B_supp_targets_wide.csv` |
+| `run_G1_B_refcheck.m` | Linear-reference gap of the nonlinear simulations | `G1_B_refcheck_20261211_202249/refcheck.csv` |
+| `run_G1_T3T4.m` | Two periodic families with a common unknown schedule; independent constraints | `G1_T3_hyp.csv`, `G1_T3_fixed.csv`, `G1_T4_T12_constraints.csv` |
+| `run_G1_T3R.m` | Same hypotheses with continuous duty refinement | `G1_T3R_20261211_213544/` |
+| `run_G1_T5.m` | HFOV record: branch profiles over duty, physical and extended timing domains | `G1_T5_20261212_124256/` |
+| `run_G1_recip_diag.m` | Reciprocal-pair determinant and conditioning, collision-operator rank, half versus full storage | `G1_recip_diag_20261212_125723/` |
+| `run_G1_recip_export.m` | Native-row mapping and singular values of the HFOV record | `G1_recip_export_20261212_130945/` |
 
-Sections of the revision scripts can be selected without editing the files:
+To run one script without rerunning the scripts before it, copy the inputs it checks from `locked_results/` into `runs/`:
 
-```matlab
-RUN = {'X7'}; run_R1_revision; clear RUN
-RUN = {'Y3'}; run_R2_revision; clear RUN
-RUN = {'Z2'}; run_R3_revision; clear RUN
-```
+- `run_G1_A`, `run_G1_B`, `run_G1_T3T4`: `G1_gate_A0.csv`, `G1_gate_T.csv`
+- `run_G1_B_refcheck`: also `G1_B_lines.csv` and the folder `G1_B_snapshot_20261210_123616/` (code snapshot of the original nonlinear run, used to confirm that the dependencies are unchanged)
+- `run_G1_T3R`: also `G1_T3_hyp.csv`
+- `run_G1_T5`: `C5_F0.csv`, `C5_refhash.csv`
 
-`run_R2_revision.m` and `run_R3_revision.m` write metrics only (no figures) and append one CSV per section to `runs/` with columns `tag, record, param, pvalue, component, method, metric, value`. Approximate run times on a desktop PC: Y1 40 min, Y2 50 min, Y3 30 min, Y4 70 min, Y5 70 min, Y6 5 min, Y7 30 min, Y8 10 min, Z1 35 min, Z2 15 min. The nine records of the frame-removal experiment are defined in `exp/kt_r2_records.m`.
+## Checking results
 
-Options added to `exp/kt_exp_decim.m` (all off by default): `cfg.decim.timing = 'uniform'` (FTC schedule), `cfg.decim.alt_refs` (every baseline also at the full rate), `cfg.decim.duty_max`, `cfg.decim.nuisance_l0` (unaliased line at the folded bin of every aliased component, solved jointly) and `cfg.decim.nuisance_select = 'evidence'` (that line added only where it lowers the negative log evidence of the bin, `core/kt_log_evidence.m`; method `kt_sel`).
+`MANIFEST_sha256.csv` lists the SHA-256 of every file here. A rerun reproduces the locked files when the same MATLAB and EIDORS versions are used; the hashes printed in each `console.txt` can be compared with the manifest.
 
-### Redrawing the figures (Python)
+## License
 
-After the MATLAB runs above:
-
-```bash
-pip install -r figures/requirements.txt
-python figures/fig_sim.py              # Fig. 2
-python figures/fig_images.py           # Figs. 3 to 5
-python figures/graphical_abstract.py   # graphical abstract (IEEE gagraphic, 660 x 295 px)
-```
-
-Each script uses the newest matching run in `runs/` and writes PDF, SVG and PNG into `figures/`.
-
-## Repository structure
-
-```
-kt_config.m, kt_addpaths.m   defaults and path set-up
-run_*.m                      experiment scripts (E0 to E10, FINAL, R1 to R3); each block is one logged run
-core/     acquisition-time model, alias map, spectra, noise weights, reconstruction matrix,
-          k-t solve (single and joint), log evidence of a bin, schedule estimation (MAP, free,
-          cross-validation), separability (principal angles), temporal-prior baseline, metrics
-eidors/   EIDORS interface: models and thorax warping, phantom and simulation,
-          Goe-MF II raw reader, row matching, reciprocity completion
-exp/      experiment drivers: simulation, sweeps, collision, real data, frame removal,
-          FTC baseline, nonlinearity index, image grids, revision analyses (record list,
-          stagger test, injection-order design with per-channel harmonic regression)
-log/      run logging, metrics export, figure export, figure-data export
-figures/  Python scripts for the manuscript figures
-```
-
-Development scripts `run_E1` to `run_E8` document the path to the final configuration (for example, the coherence-based schedule estimator in `core/kt_estimate_timing.m` was replaced by the MAP estimator because regional phase differences bias it). They are kept for transparency; the manuscript numbers come from the scripts in the table above.
-
-## Notes
-
-- `frame_timing_correct` in EIDORS 3.12 resets its `method` argument to `'fft'` when called with two arguments; `exp/kt_try_ftc.m` passes three arguments so that the `'linear'` mode is really used.
-- `eidors/kt_simulate.m` accepts a per-frame schedule (`tau` of size M x F) and, with the linear forward model, timing jitter (`cfg.sim.jitter_s`) and a drift of the harmonic frequencies (`cfg.sim.f0_drift`).
-- Records that store only half of the reciprocal measurement pairs (the HFOV record) are completed by reciprocity before `frame_timing_correct`, which assumes 208 measurements per frame.
-
-## Citation
-
-If you use this code, please cite the manuscript above (details will be updated after publication) and the source publication of every data record you use.
+MIT (see `LICENSE`). The EIT records keep the terms set by their contributors.
